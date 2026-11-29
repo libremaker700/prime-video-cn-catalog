@@ -77,48 +77,43 @@
         "english_title": "Sneaky Pete",
         "first_air_year": 2015
       },
-      "checked_at": "2026-10-29T15:48:08+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
-        "query": "Sneaky Pete 2015 电视剧 中文名 国内译名",
-        "usage": {
-          "credits": 1
-        },
-        "results": [
+        "stage_order": [
+          "tavily",
+          "douban",
+          "wikipedia",
+          "baidu"
+        ],
+        "stages": [
           {
-            "title": "一口氣看完了《詐欺擔保人》，這是Netflix 最近新上的影集",
-            "url": "https://www.facebook.com/leftymovie/posts/%E4%B8%80%E5%8F%A3%E6%B0%A3%E7%9C%8B%E5%AE%8C%E4%BA%86%E8%A9%90%E6%AC%BA%E6%93%94%E4%BF%9D%E4%BA%BA%E9%80%99%E6%98%AF-netflix-%E6%9C%80%E8%BF%91%E6%96%B0%E4%B8%8A%E7%9A%84%E5%BD%B1%E9%9B%86%E6%88%91%E8%A6%BA%E5%BE%97%E5%BE%88%E8%81%B0%E6%98%8E%E5%BE%88%E6%8E%A8%E8%96%A6%E7%B5%A6%E5%A4%A7%E5%AE%B6%E4%B8%BB%E8%A7%92%E6%98%AF%E4%B8%80%E4%BD%8D%E8%A9%90%E6%AC%BA%E5%B8%AB%E9%99%B0%E9%8C%AF%E9%99%BD%E5%B7%AE%E4%B8%8B%E9%A0%82%E6%9B%BF%E4%BA%86%E7%8D%84%E5%8F%8B%E7%9A%84%E8%BA%AB%E4%BB%BD%E4%BE%86%E5%88%B0%E4%BA%86%E6%96%B0%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%83%B3%E4%B8%8D%E5%88%B0%E9%80%99%E5%AE%B6%E5%BA%AD%E4%B9%9F%E6%98%AF%E8%A4%87%E9%9B%9C%E5%88%B0/1629037551919731",
-            "score": 0.5198388
+            "query": "\"Sneaky Pete\" 2015 中文名",
+            "error": "local_budget_exhausted",
+            "results": []
           },
           {
-            "title": "老闆猴on X: \"🎭 美国高智商犯罪剧集《诈欺担保人》 ...",
-            "url": "https://x.com/wuliangfazun/status/1918130422699180322",
-            "score": 0.43323857
+            "stage": "douban",
+            "status": "unavailable",
+            "results": []
           },
           {
-            "title": "Sneaky Pete : r/netflix",
-            "url": "https://www.reddit.com/r/netflix/comments/1ltn0yf/sneaky_pete?tl=zh-hant",
-            "score": 0.1690218
+            "stage": "wikipedia",
+            "status": "not_found",
+            "results": []
           },
           {
-            "title": "詐欺擔保人(2015)",
-            "url": "https://www.themoviedb.org/tv/64199-sneaky-pete?language=zh-TW",
-            "score": 0.16498712
-          },
-          {
-            "title": "诈欺担保人第一季",
-            "url": "https://baike.baidu.com/item/%E8%AF%88%E6%AC%BA%E6%8B%85%E4%BF%9D%E4%BA%BA%E7%AC%AC%E4%B8%80%E5%AD%A3/18336606",
-            "score": 0.106309816
-          },
-          {
-            "title": "〔美劇〕《詐欺擔保人》：冒充身分不夠，欠債騙子還要幫罪犯擔保 - 凱特C",
-            "url": "https://katecfilms.blogspot.com/2017/02/blog-post.html",
-            "score": 0.051087577
+            "stage": "baidu",
+            "status": "unavailable",
+            "results": []
           }
         ],
+        "candidate_names": [],
+        "playback_status": "not_checked",
+        "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-28T15:48:08+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "0fba2c2d140edd40a7fc51619e837724ef52c8676876c0fefe856f0392cfbe18": {
       "identity": {
@@ -129,48 +124,43 @@
         "english_title": "Made in Heaven",
         "first_air_year": 2019
       },
-      "checked_at": "2026-10-29T15:48:08+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
-        "query": "Made in Heaven 2019 电视剧 中文名 国内译名",
-        "usage": {
-          "credits": 1
-        },
-        "results": [
+        "stage_order": [
+          "tavily",
+          "douban",
+          "wikipedia",
+          "baidu"
+        ],
+        "stages": [
           {
-            "title": "Made In Heaven - Season 1",
-            "url": "https://www.primevideo.com/detail/0OO47CBJ1NU885PDG2V3IA05LU?tr=vc",
-            "score": 0.72884524
+            "stage": "tavily",
+            "status": "unavailable",
+            "results": []
           },
           {
-            "title": "Made in Heaven（Indian television series ...",
-            "url": "https://baike.baidu.com/en/item/Made%20in%20Heaven/1772417",
-            "score": 0.72418857
+            "stage": "douban",
+            "status": "unavailable",
+            "results": []
           },
           {
-            "title": "Made in Heaven",
-            "url": "https://www.rottentomatoes.com/tv/made_in_heaven",
-            "score": 0.55072874
+            "stage": "wikipedia",
+            "status": "not_found",
+            "results": []
           },
           {
-            "title": "Made in Heaven (TV Series 2019)",
-            "url": "https://www.themoviedb.org/tv/87407-made-in-heaven?language=tr",
-            "score": 0.5010992
-          },
-          {
-            "title": "Made In Heaven (@madeinheaventv)",
-            "url": "https://www.instagram.com/madeinheaventv",
-            "score": 0.486015
-          },
-          {
-            "title": "MADE IN HEAVEN | S01E01- All That Glitters Is Gold",
-            "url": "https://www.youtube.com/watch?v=oYWcsnyI4i4",
-            "score": 0.26206252
+            "stage": "baidu",
+            "status": "unavailable",
+            "results": []
           }
         ],
+        "candidate_names": [],
+        "playback_status": "not_checked",
+        "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-28T15:48:08+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "63a1e71c622cb1a5a8d7e7d5282cec409587e37c2d117749e224db6de41bb6d4": {
       "identity": {
@@ -248,7 +238,7 @@
         "english_title": "Mirzapur",
         "first_air_year": 2018
       },
-      "checked_at": "2026-11-24T04:46:12+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -284,7 +274,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-24T10:46:12+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "220427ed86a67f3aad5b0d02b56facd6d81a0b3d4fed1c0dc1b167d52ce6e54c": {
       "identity": {
@@ -295,7 +285,7 @@
         "english_title": "Patriot",
         "first_air_year": 2015
       },
-      "checked_at": "2026-11-24T04:46:12+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -331,7 +321,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-24T10:46:12+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "b378c38f739670ef96db03bc948eb3474680bc3093d8bef96cbba343610020c1": {
       "identity": {
@@ -342,7 +332,7 @@
         "english_title": "Four More Shots Please!",
         "first_air_year": 2019
       },
-      "checked_at": "2026-11-24T04:46:12+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -378,7 +368,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-24T10:46:12+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "774fe2772ca1e6ec8fdef8fff3f045c0de5a51e1d706ea64530a5267fec3113c": {
       "identity": {
@@ -389,7 +379,7 @@
         "english_title": "Comrade Detective",
         "first_air_year": 2017
       },
-      "checked_at": "2026-11-24T04:46:12+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -425,7 +415,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-24T10:46:12+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "17f684f082e3c50a473670333f3611993ef4bb4b1dc1b7d49fd5efefe300befc": {
       "identity": {
@@ -436,7 +426,7 @@
         "english_title": "The Collection",
         "first_air_year": 2017
       },
-      "checked_at": "2026-11-24T04:46:12+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -472,7 +462,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-24T10:46:12+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "01d538aacd2a064d63d9fd7422465ab2e8604e41fd51f8334fdaf88b7bb22154": {
       "identity": {
@@ -3188,7 +3178,7 @@
         "english_title": "The Forgotten Army - Azaadi Ke Liye",
         "first_air_year": 2020
       },
-      "checked_at": "2026-11-23T04:54:03+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -3224,7 +3214,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-23T10:54:03+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "70ef77cf3dff6e7811be4d5bbc779fed358ded35ea05ca0f79b49106734ec9af": {
       "identity": {
@@ -3235,7 +3225,7 @@
         "english_title": "Good Omens",
         "first_air_year": 2019
       },
-      "checked_at": "2026-11-23T04:54:03+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -3271,7 +3261,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-23T10:54:03+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "be684dcf63a82290f14950b60774136a106339237968bf60741dd2ffe85a090b": {
       "identity": {
@@ -3282,7 +3272,7 @@
         "english_title": "The Expanse",
         "first_air_year": 2015
       },
-      "checked_at": "2026-11-23T04:54:03+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -3318,7 +3308,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-23T10:54:03+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "533fb669ff7ad5d334762296e3a330861667bf1cf9ed6539c20371e98da47ed7": {
       "identity": {
@@ -3329,7 +3319,7 @@
         "english_title": "Too Old to Die Young",
         "first_air_year": 2019
       },
-      "checked_at": "2026-11-23T04:54:03+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -3365,7 +3355,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-23T10:54:03+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "f25d499c635b3438418c31fb51df79830d1e49105a9069d6f552a4afdadc844d": {
       "identity": {
@@ -3376,7 +3366,7 @@
         "english_title": "Sterling Point",
         "first_air_year": 2026
       },
-      "checked_at": "2026-11-23T04:54:03+00:00",
+      "checked_at": "2026-11-29T12:39:17+00:00",
       "status": "pending_review",
       "evidence": {
         "stage_order": [
@@ -3412,7 +3402,7 @@
         "retryable": true,
         "status": "pending_review"
       },
-      "next_retry_at": "2026-11-23T10:54:03+00:00"
+      "next_retry_at": "2026-11-29T18:39:17+00:00"
     },
     "c029278912c61ef038f4631037df27521070def50b7757f40e9cdf27b91f5363": {
       "identity": {
