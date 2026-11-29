@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-28T04:43:49+00:00",
+  "checked_at": "2026-11-29T12:39:17+00:00",
   "searched": 0,
   "direct_verified": 0,
   "cache_hits": 0,
-  "skipped_verified": 57,
-  "pending": 148,
+  "skipped_verified": 58,
+  "pending": 150,
   "attempted": 12,
   "monthly_reserved": 100,
   "monthly_limit": 100,
   "summaries": {
     "attempted": 0,
     "verified": 0,
-    "pending": 174,
+    "pending": 176,
     "cache_hits": 0
   },
   "keys_configured": 4,
   "key_failovers": 0,
-  "remaining_unverified": 203,
+  "remaining_unverified": 205,
   "direct_network_errors": 1,
   "source_diagnostics": [
     {
