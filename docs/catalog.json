@@ -1,7 +1,7 @@
 {
   "schema": "prime-video-cn-catalog/1",
-  "generated_at": "2026-11-29T12:01:14+00:00",
-  "item_count": 263,
+  "generated_at": "2026-11-30T13:48:25+00:00",
+  "item_count": 268,
   "items": [
     {
       "id": "seed:the-tomorrow-war",
@@ -2699,7 +2699,7 @@
       ],
       "updated_at": "2026-10-30T00:53:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:53+00:00",
+      "metadata_attempted_at": "2026-11-30T13:48:05+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:53:01+00:00"
     },
@@ -2909,7 +2909,7 @@
       ],
       "updated_at": "2026-10-30T00:53:07+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:58+00:00",
+      "metadata_attempted_at": "2026-11-30T13:48:10+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.6159cf4c-78ee-4efd-80e7-f6e055bfeebd",
       "metadata_checked_at": "2026-10-30T00:53:07+00:00"
@@ -4642,7 +4642,7 @@
       ],
       "updated_at": "2026-11-14T04:05:43+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:28+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:44+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.674c80d4-49b4-4707-bf8d-b017e9ea90e6",
       "metadata_checked_at": "2026-11-14T04:05:43+00:00"
@@ -6226,7 +6226,7 @@
       ],
       "updated_at": "2026-10-30T00:39:02+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:47+00:00",
+      "metadata_attempted_at": "2026-11-30T13:48:01+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:39:02+00:00"
     },
@@ -7577,7 +7577,7 @@
       ],
       "updated_at": "2026-11-13T04:11:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:21+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:35+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.da5ce776-2d19-4228-bc36-88581e0bf429",
       "metadata_checked_at": "2026-11-13T04:11:01+00:00"
@@ -8136,7 +8136,7 @@
       ],
       "updated_at": "2026-11-21T04:09:03+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:15+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:28+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-21T04:09:03+00:00",
       "synopsis_status": "ok",
@@ -8713,7 +8713,7 @@
       "updated_at": "2026-11-13T04:13:09+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "name_checked_at": "2026-10-29T15:52:36+00:00",
-      "metadata_attempted_at": "2026-11-29T12:00:22+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:36+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-13T04:13:09+00:00"
     },
@@ -9789,13 +9789,13 @@
           "official_title_zh": "Clifford the Big Red Dog - Season 2",
           "year": 2020,
           "release_date": "2020年5月21日",
-          "official_checked_at": "2026-11-29T12:01:01+00:00",
+          "official_checked_at": "2026-11-30T13:48:12+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-              "retrieved_at": "2026-11-29T12:01:01+00:00"
+              "retrieved_at": "2026-11-30T13:48:12+00:00"
             }
           ],
           "synopsis_original": "Emily Elizabeth, Clifford, and all of Birdwell Island continue the adventures as they build the island’s first mini golf course, hang ten on some gnarly waves, and meet the cutest new puppy pal - Hudson! From gathering clues disguised as special agents to singing a sea shanty with the elusive Babette, the friends learn patience, teamwork, and that practice makes perfect when trying something new.",
@@ -9811,7 +9811,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3c55573cf7c0bc84b4afe91e51c232d7cf04660da282cf439ba76eb7279d80c4._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-29T12:01:01+00:00"
+            "retrieved_at": "2026-11-30T13:48:12+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9835,7 +9835,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/5aed5adaa44c9a54960c1f47374d0ab5175762ce491559a6a0a569b476cb86fc._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-29T12:01:02+00:00"
+            "retrieved_at": "2026-11-30T13:48:12+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9845,13 +9845,13 @@
           "official_link": "/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.1ebadd0a-6010-1c15-36f8-990b685f4921",
-          "official_checked_at": "2026-11-29T12:01:01+00:00",
+          "official_checked_at": "2026-11-30T13:48:12+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-              "retrieved_at": "2026-11-29T12:01:01+00:00"
+              "retrieved_at": "2026-11-30T13:48:12+00:00"
             }
           ],
           "synopsis_original": "Come along with Emily Elizabeth, Clifford, and their friends as they spend a day at the Birdwell Fun Fair, become hard hitting reporters, and build a cool clubhouse! From throwing a welcome party for a new islander to turning the sounds of a thunderstorm into a new song, the friends learn that they can always look to each other when they feel scared and the importance of enjoying today.",
@@ -9869,27 +9869,27 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-          "retrieved_at": "2026-11-29T12:01:01+00:00"
+          "retrieved_at": "2026-11-30T13:48:12+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RUQ85ACX38H2CYGZWPEJ5J9Q2",
-          "retrieved_at": "2026-11-29T12:01:00+00:00"
+          "retrieved_at": "2026-11-30T13:48:11+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-          "retrieved_at": "2026-11-29T12:01:01+00:00"
+          "retrieved_at": "2026-11-30T13:48:12+00:00"
         }
       ],
-      "updated_at": "2026-11-29T12:01:04+00:00",
+      "updated_at": "2026-11-30T13:48:16+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:01:04+00:00",
+      "metadata_attempted_at": "2026-11-30T13:48:16+00:00",
       "refresh_status": "partial",
       "prime_series_id": "amzn1.dv.gti.d67af1e5-6bf7-4c6b-bad5-1acd26bb28fa",
-      "metadata_checked_at": "2026-11-29T12:01:04+00:00",
+      "metadata_checked_at": "2026-11-30T13:48:16+00:00",
       "official_unmapped_seasons": [
         {
           "season": 1,
@@ -13475,7 +13475,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2002年6月20日",
       "genres": "动作片",
-      "metadata_attempted_at": "2026-11-29T12:00:48+00:00",
+      "metadata_attempted_at": "2026-11-30T13:48:01+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.4b0c9f3d-c948-408f-939e-4dcebd661bea",
       "year": 2002,
@@ -15442,7 +15442,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2023年2月28日",
       "genres": "剧情片 / 运动",
-      "metadata_attempted_at": "2026-11-29T12:00:16+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:28+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.b2ac0356-dbd2-4d0b-9840-4d627e72d8bc",
       "year": 2023,
@@ -16218,7 +16218,7 @@
       ],
       "updated_at": "2026-11-06T04:20:25+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-11-29T12:00:38+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:52+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.c1ed569e-ac5b-41fd-8e81-bb521ecdd9ec",
       "metadata_checked_at": "2026-11-06T04:20:25+00:00"
@@ -16409,7 +16409,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2025年10月8日",
       "genres": "剧情片 / 悬疑",
-      "metadata_attempted_at": "2026-11-29T12:00:16+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:29+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.cf680bd3-9747-48d3-bf82-935b585e3b69",
       "year": 2025,
@@ -22079,7 +22079,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0FF2SKGT92MS7VE0SZWCAIKZ7R",
-          "retrieved_at": "2026-11-23T04:24:22+00:00"
+          "retrieved_at": "2026-11-30T13:47:27+00:00"
         }
       ],
       "original_title": null,
@@ -22091,31 +22091,31 @@
       "official_catalog_id": "amzn1.dv.gti.0471431b-a731-40da-914c-81d566f66947",
       "year": 2026,
       "release_date": "2026年11月19日",
-      "official_checked_at": "2026-11-23T04:24:22+00:00",
+      "official_checked_at": "2026-11-30T13:47:27+00:00",
       "synopsis_zh": "茱德德里带着秘密任务踏入了精英贵族学校塔古斯大学，目标是打入卡什兄弟的圈子，查明她哥哥的死亡真相。一场始于复仇的行动，逐渐演变成由诱惑、禁忌吸引和谎言交织而成的危险三角博弈，将她推向一个她可能还没准备好面对的真相。本片改编自艾力克斯米雷茲的小说。",
       "synopsis_status": "ok",
       "synopsis_source_type": "prime_official",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0FF2SKGT92MS7VE0SZWCAIKZ7R",
       "poster": {
-        "path": "images/356571294275f6a4f607d46589ba7562dc32d4638b4402283eebfcf3cfa919aa.jpg",
-        "sha256": "356571294275f6a4f607d46589ba7562dc32d4638b4402283eebfcf3cfa919aa",
+        "path": "images/356aab80b4e3a7eaef1ca130d2d90b4a8ba64038d2178d9714b9c57ddc98b3f4.jpg",
+        "sha256": "356aab80b4e3a7eaef1ca130d2d90b4a8ba64038d2178d9714b9c57ddc98b3f4",
         "width": 1280,
         "height": 720,
         "scope": "series",
         "season_number": null,
-        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/ca5a3362a1824b21c697171b7617bc6ad1e1e90073ea69b111f770207bbe21d0._SX1280_FMjpg_.jpg",
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/14a621eff8d75999778ad29325aa559ff95b4401240b4b92aa427902164d7a38._SX1280_FMpng_.png",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-23T04:24:22+00:00"
+        "retrieved_at": "2026-11-30T13:47:27+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "剧情片",
-      "metadata_attempted_at": "2026-11-23T04:24:22+00:00",
+      "metadata_attempted_at": "2026-11-30T13:47:27+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-23T04:24:22+00:00",
-      "updated_at": "2026-11-23T04:24:22+00:00"
+      "metadata_checked_at": "2026-11-30T13:47:27+00:00",
+      "updated_at": "2026-11-30T13:47:27+00:00"
     },
     {
       "id": "prime:0F70VSR2U5TZ8DPRTBAZMYKO60",
@@ -25497,7 +25497,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0U595BSAIY6JP5I1WBTDZAVWG9",
-          "retrieved_at": "2026-11-28T04:30:33+00:00"
+          "retrieved_at": "2026-11-30T13:47:27+00:00"
         }
       ],
       "original_title": null,
@@ -25509,7 +25509,7 @@
       "official_catalog_id": "amzn1.dv.gti.fd338660-b7a2-450e-bf4d-4fb55bf77c09",
       "year": 2023,
       "release_date": "2023年11月20日",
-      "official_checked_at": "2026-11-28T04:30:33+00:00",
+      "official_checked_at": "2026-11-30T13:47:27+00:00",
       "synopsis_original": "When NFL superstar Barry Sanders vanished at the height of his career, he left the NFL world in shock. He was still in his prime, chasing the all-time NFL rushing record when he boarded a flight to England and never stepped foot on the field again. Now, 24 years later, Barry retraces his steps through the streets of London to finally confront the mystery.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0U595BSAIY6JP5I1WBTDZAVWG9",
       "synopsis_status": "translation_pending",
@@ -25523,14 +25523,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/c74a949d18dc70d804b8496ea6efec7ca78e56a9e4d630d685d75ea8fffaa277._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-28T04:30:33+00:00"
+        "retrieved_at": "2026-11-30T13:47:27+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "纪录片 / 运动",
-      "metadata_attempted_at": "2026-11-29T11:59:50+00:00",
-      "refresh_status": "failed"
+      "metadata_attempted_at": "2026-11-30T13:47:27+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-11-30T13:47:27+00:00",
+      "updated_at": "2026-11-30T13:47:27+00:00"
     },
     {
       "id": "prime:0I6CIETYDGXNY12IEUOOO3V04Z",
@@ -25599,7 +25601,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0LTQ8DGDU40Z1T8G3MNLMC7XEB",
-          "retrieved_at": "2026-11-29T12:01:12+00:00"
+          "retrieved_at": "2026-11-30T13:47:25+00:00"
         }
       ],
       "original_title": null,
@@ -25611,7 +25613,7 @@
       "official_catalog_id": "amzn1.dv.gti.70a9f728-7d57-0b95-7c78-d37ffe2958d3",
       "year": 2013,
       "release_date": "2013年1月31日",
-      "official_checked_at": "2026-11-29T12:01:12+00:00",
+      "official_checked_at": "2026-11-30T13:47:25+00:00",
       "synopsis_zh": "在一次僵尸天启之后，幸存者朱莉被R从僵尸袭击中营救出来，但他恰好也是一个不死之人。然而，随着他俩关系的发展，R似乎又开始变成了人类。那么到底还会有希望吗？",
       "synopsis_status": "ok",
       "synopsis_source_type": "prime_official",
@@ -25626,12 +25628,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/5d4305d100abf53fb15b4cbbf055946818598175830cc1810005ac0726e7034f._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-29T12:01:12+00:00"
+        "retrieved_at": "2026-11-30T13:47:25+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "genres": "爱情 / 喜剧 / 恐怖内容 / 年轻成人观众"
+      "genres": "爱情 / 喜剧 / 恐怖内容 / 年轻成人观众",
+      "metadata_attempted_at": "2026-11-30T13:47:25+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-11-30T13:47:25+00:00",
+      "updated_at": "2026-11-30T13:47:25+00:00"
     },
     {
       "id": "prime:0RYOLIDDR9BUNAK8SXOUABD2KC",
@@ -25679,7 +25685,9 @@
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "genres": "恐怖内容 / 喜剧"
+      "genres": "恐怖内容 / 喜剧",
+      "metadata_attempted_at": "2026-11-30T13:47:25+00:00",
+      "refresh_status": "failed"
     },
     {
       "id": "prime:0GDDZX9KUOIZ7RLO3ZD0QE0HRX",
@@ -25696,7 +25704,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0GDDZX9KUOIZ7RLO3ZD0QE0HRX",
-          "retrieved_at": "2026-11-29T12:01:14+00:00"
+          "retrieved_at": "2026-11-30T13:47:26+00:00"
         }
       ],
       "original_title": null,
@@ -25708,7 +25716,7 @@
       "official_catalog_id": "amzn1.dv.gti.148a9017-5ba7-4033-a1f6-8dde91740ffd",
       "year": 2012,
       "release_date": "2011年12月31日",
-      "official_checked_at": "2026-11-29T12:01:14+00:00",
+      "official_checked_at": "2026-11-30T13:47:26+00:00",
       "synopsis_original": "When their car breaks down, seven friends on a road trip to Las Vegas are forced to stop at a roadside motel. With no other option, they are convinced to spend the night, but soon realize that they are trapped, then are killed off one at a time.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0GDDZX9KUOIZ7RLO3ZD0QE0HRX",
       "synopsis_status": "translation_pending",
@@ -25722,12 +25730,259 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/dd0cf999d49f67b6747a8b45a8157f0c81c8bfe475db9edd92dbca6a37a3f83d._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-29T12:01:14+00:00"
+        "retrieved_at": "2026-11-30T13:47:26+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "genres": "恐怖内容"
+      "genres": "恐怖内容",
+      "metadata_attempted_at": "2026-11-30T13:47:26+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-11-30T13:47:26+00:00",
+      "updated_at": "2026-11-30T13:47:26+00:00"
+    },
+    {
+      "id": "prime:0RNA7FGRLKHSV1BNM01TY8Q33T",
+      "slug": "prime-0rna7fgrlkhsv1bnm01ty8q33t",
+      "prime_id": "0RNA7FGRLKHSV1BNM01TY8Q33T",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "红色一号：冬日行动",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "红色一号：冬日行动",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0RNA7FGRLKHSV1BNM01TY8Q33T",
+          "retrieved_at": "2026-11-30T13:48:21+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2024年11月5日",
+        "genres": "动作片 / 喜剧 / 冒险片 / 奇幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.d2fcaffb-0740-430f-8abb-cbdb00347239",
+      "year": 2024,
+      "release_date": "2024年11月5日",
+      "official_checked_at": "2026-11-30T13:48:21+00:00",
+      "synopsis_zh": "圣诞老人（代号：红色一号）被绑架后，北极安全主管（道恩强森饰）必须与世界上最臭名昭著的赏金猎人（克里斯埃文斯饰）联手，环绕地球执行充满刺激的任务，以拯救圣诞节。",
+      "synopsis_status": "ok",
+      "synopsis_source_type": "prime_official",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0RNA7FGRLKHSV1BNM01TY8Q33T",
+      "poster": {
+        "path": "images/91e119c06fd205b1acf959156a0cf4ca61eded6d9fa557a96cc9aa2dea9a699c.jpg",
+        "sha256": "91e119c06fd205b1acf959156a0cf4ca61eded6d9fa557a96cc9aa2dea9a699c",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/4cf72f249c3520bf05438824a039bfceaab19d21b533d20c2165829384561f1d._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-11-30T13:48:21+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "动作片 / 喜剧 / 冒险片 / 奇幻"
+    },
+    {
+      "id": "prime:0RUIXUPXN7Y81XZNI33TAQ8ZF9",
+      "slug": "prime-0ruixupxn7y81xzni33taq8zf9",
+      "prime_id": "0RUIXUPXN7Y81XZNI33TAQ8ZF9",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Godzilla x Kong: The New Empire",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Godzilla x Kong: The New Empire",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0RUIXUPXN7Y81XZNI33TAQ8ZF9",
+          "retrieved_at": "2026-11-30T13:48:22+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2024年3月28日",
+        "genres": "动作片 / 冒险片 / 奇幻 / 科幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.d662a299-4839-4552-84c7-c2a01865b755",
+      "year": 2024,
+      "release_date": "2024年3月28日",
+      "official_checked_at": "2026-11-30T13:48:22+00:00",
+      "synopsis_original": "This fifth entry in the MonsterVerse franchise finds the almighty Kong and the fearsome Godzilla up against a colossal undiscovered threat hidden within our world, challenging their very existence â€\" and our own.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0RUIXUPXN7Y81XZNI33TAQ8ZF9",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/dd341f4ea31dcaedd91d33e7c05c7782346c1cbfaa1ef56ce21cdea03f4162a4.jpg",
+        "sha256": "dd341f4ea31dcaedd91d33e7c05c7782346c1cbfaa1ef56ce21cdea03f4162a4",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/57d900ab5a21ff26477a1fab15775da9a3fc936bf18f02d0a77ee1cdd30ecc49._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-11-30T13:48:22+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "动作片 / 冒险片 / 奇幻 / 科幻"
+    },
+    {
+      "id": "prime:0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
+      "slug": "prime-0h7hksztgmwj6unybskc7z4qw3",
+      "prime_id": "0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Die Hard (4K UHD)",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Die Hard (4K UHD)",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
+          "retrieved_at": "2026-11-30T13:48:23+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "1988年7月14日",
+        "genres": "动作片 / 悬疑"
+      },
+      "official_catalog_id": "amzn1.dv.gti.22a9f6cc-91ae-e99c-acab-7e052898a023",
+      "year": 1988,
+      "release_date": "1988年7月14日",
+      "official_checked_at": "2026-11-30T13:48:23+00:00",
+      "synopsis_original": "A New York City cop faces a terrorist group in his wife's office building.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/92b4fa7b71157aa16d719d26069ee921c5ffd94c68350a2ee2cdfb45a201f683.jpg",
+        "sha256": "92b4fa7b71157aa16d719d26069ee921c5ffd94c68350a2ee2cdfb45a201f683",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/7fa4646c4d25a172eaff2c43e8fda19956bc60dcf520d29426ff67e187d9cf61._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-11-30T13:48:23+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "动作片 / 悬疑"
+    },
+    {
+      "id": "prime:0MIM5BCJEH2XM0W11YPY5RKMGS",
+      "slug": "prime-0mim5bcjeh2xm0w11ypy5rkmgs",
+      "prime_id": "0MIM5BCJEH2XM0W11YPY5RKMGS",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "大破天幕杀机",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "大破天幕杀机",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0MIM5BCJEH2XM0W11YPY5RKMGS",
+          "retrieved_at": "2026-11-30T13:48:23+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2012年11月8日",
+        "genres": "动作片 / 悬疑 / 冒险片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.7c573752-29f1-47e2-bb71-afd978b23dbc",
+      "year": 2012,
+      "release_date": "2012年11月8日",
+      "official_checked_at": "2026-11-30T13:48:23+00:00",
+      "synopsis_zh": "丹尼尔·克雷格以詹姆斯·邦德的身份回归，他对军情六处领导人 M（朱迪·丹奇饰）的忠诚受到考验，因为她的过去再次困扰着她。 007 必须追查并摧毁威胁，无论代价多么个人化。 哈维尔·巴登和拉尔夫·费因斯也出演。",
+      "synopsis_status": "ok",
+      "synopsis_source_type": "prime_official",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0MIM5BCJEH2XM0W11YPY5RKMGS",
+      "poster": {
+        "path": "images/c1aecfcc30d9a07b188ba0fface38b5ecb1f40e31e902d5e45c924051d2e3293.jpg",
+        "sha256": "c1aecfcc30d9a07b188ba0fface38b5ecb1f40e31e902d5e45c924051d2e3293",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/ec30ff9fd940a5479a059224cbb39e9cbba2735125f5687d39b248842bb271b4._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-11-30T13:48:24+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "动作片 / 悬疑 / 冒险片"
+    },
+    {
+      "id": "prime:0NF63ZTHF0RB5LRSQNO3WYK1FR",
+      "slug": "prime-0nf63zthf0rb5lrsqno3wyk1fr",
+      "prime_id": "0NF63ZTHF0RB5LRSQNO3WYK1FR",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "量子危机",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "量子危机",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0NF63ZTHF0RB5LRSQNO3WYK1FR",
+          "retrieved_at": "2026-11-30T13:48:24+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2008年11月13日",
+        "genres": "动作片 / 悬疑 / 冒险片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.8b9d82d8-33c1-4e89-ba53-04f03cdc5647",
+      "year": 2008,
+      "release_date": "2008年11月13日",
+      "official_checked_at": "2026-11-30T13:48:24+00:00",
+      "synopsis_zh": "邦德（丹尼尔·克雷格饰）在全球范围内不间断地寻求正义，揭开了神秘的量子组织控制世界上最重要的自然资源之一的错综复杂的阴谋！ 朱迪·丹奇也出演",
+      "synopsis_status": "ok",
+      "synopsis_source_type": "prime_official",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0NF63ZTHF0RB5LRSQNO3WYK1FR",
+      "poster": {
+        "path": "images/519fa631f828cf47379605e465a4943d9fa42406268608d7b191e6661ddd69d3.jpg",
+        "sha256": "519fa631f828cf47379605e465a4943d9fa42406268608d7b191e6661ddd69d3",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/d630c7f3607f560a0e01ab115c27052787ac05ff1ed923a1183f05c42d36b078._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-11-30T13:48:24+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "动作片 / 悬疑 / 冒险片"
     }
   ]
 }
