@@ -1,28 +1,24 @@
 {
-  "checked_at": "2026-11-29T12:39:17+00:00",
+  "checked_at": "2026-11-30T14:30:51+00:00",
   "searched": 0,
   "direct_verified": 0,
   "cache_hits": 0,
-  "skipped_verified": 58,
-  "pending": 150,
+  "skipped_verified": 61,
+  "pending": 152,
   "attempted": 12,
   "monthly_reserved": 100,
   "monthly_limit": 100,
   "summaries": {
     "attempted": 0,
     "verified": 0,
-    "pending": 176,
+    "pending": 178,
     "cache_hits": 0
   },
   "keys_configured": 4,
   "key_failovers": 0,
-  "remaining_unverified": 205,
+  "remaining_unverified": 207,
   "direct_network_errors": 1,
   "source_diagnostics": [
-    {
-      "host": "baike.baidu.com",
-      "http_status": 403
-    },
     {
       "host": "zh.wikipedia.org",
       "http_status": 429
