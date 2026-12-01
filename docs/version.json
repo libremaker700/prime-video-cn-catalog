@@ -1,10 +1,10 @@
 {
-  "version": "495d10b6158ecdf1",
-  "catalog_sha256": "495d10b6158ecdf16e7ba8be08932975ecf00cf0dda59f54d3efe840323879a8",
-  "catalog_path": "releases/495d10b6158ecdf16e7ba8be08932975ecf00cf0dda59f54d3efe840323879a8/catalog.json",
-  "generated_at": "2026-12-01T21:12:34+00:00",
+  "version": "369510a22286858d",
+  "catalog_sha256": "369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c",
+  "catalog_path": "releases/369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c/catalog.json",
+  "generated_at": "2026-12-01T22:00:47+00:00",
   "last_success_at": "2026-10-29T00:56:48+00:00",
-  "publication_reason": "partial_sync",
+  "publication_reason": "verified_title_lookup",
   "item_count": 269,
   "image_count": 378,
   "refresh_status": "partial",
@@ -20,5 +20,5 @@
     "deferred": 0,
     "budget_seconds": 1200
   },
-  "previous_catalog_path": "releases/acf56d87ba349b7367a3c8eda3c17429adaed2fe17674d473f45764799ba938e/catalog.json"
+  "previous_catalog_path": "releases/495d10b6158ecdf16e7ba8be08932975ecf00cf0dda59f54d3efe840323879a8/catalog.json"
 }

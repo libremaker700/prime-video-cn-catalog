@@ -1,36 +1,71 @@
 {
-  "checked_at": "2026-11-30T14:30:51+00:00",
-  "searched": 0,
-  "direct_verified": 0,
+  "checked_at": "2026-12-01T21:58:21+00:00",
+  "searched": 36,
+  "direct_verified": 1,
   "cache_hits": 0,
   "skipped_verified": 61,
   "pending": 152,
   "attempted": 12,
-  "monthly_reserved": 100,
+  "monthly_reserved": 36,
   "monthly_limit": 100,
   "summaries": {
     "attempted": 0,
     "verified": 0,
-    "pending": 178,
+    "pending": 179,
     "cache_hits": 0
   },
   "keys_configured": 4,
   "key_failovers": 0,
   "remaining_unverified": 207,
-  "direct_network_errors": 1,
+  "direct_network_errors": 2,
   "source_diagnostics": [
+    {
+      "host": "baike.baidu.com",
+      "http_status": 403
+    },
     {
       "host": "zh.wikipedia.org",
       "http_status": 429
     }
   ],
-  "verified_changes": [],
-  "published_name_changes": 0,
+  "verified_changes": [
+    {
+      "id": "prime:B0B6QGZXXP",
+      "before": "狮鹫",
+      "after": "狮鹫",
+      "name_status": "verified_title_sources"
+    }
+  ],
+  "published_name_changes": 1,
   "lookup_order": [
     "tavily",
     "douban",
     "wikipedia",
     "baidu"
   ],
-  "status": "degraded"
+  "status": "completed_with_pending",
+  "version": {
+    "version": "369510a22286858d",
+    "catalog_sha256": "369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c",
+    "catalog_path": "releases/369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c/catalog.json",
+    "generated_at": "2026-12-01T22:00:47+00:00",
+    "last_success_at": "2026-10-29T00:56:48+00:00",
+    "publication_reason": "verified_title_lookup",
+    "item_count": 269,
+    "image_count": 378,
+    "refresh_status": "partial",
+    "last_attempt_at": "2026-12-01T21:12:34+00:00",
+    "last_partial_at": "2026-12-01T21:12:34+00:00",
+    "refresh_counts": {
+      "processed": 268,
+      "checked": 22,
+      "reused": 234,
+      "pending": 35,
+      "failures": 29,
+      "attempted": 34,
+      "deferred": 0,
+      "budget_seconds": 1200
+    },
+    "previous_catalog_path": "releases/495d10b6158ecdf16e7ba8be08932975ecf00cf0dda59f54d3efe840323879a8/catalog.json"
+  }
 }
