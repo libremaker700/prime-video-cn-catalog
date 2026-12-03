@@ -1,85 +1,127 @@
 [
   {
-    "prime_id": "B0HL9LBXL9",
+    "prime_id": "B0HKDMM5NM",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "pending_review",
     "reason": "Prime page identity mismatch"
   },
   {
-    "prime_id": "B0HKLG57S5",
+    "prime_id": "B0HNHZWX97",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "pending_review",
     "reason": "Prime page identity mismatch"
   },
   {
-    "prime_id": "B0HG722RCL",
+    "prime_id": "B0H8MJDX37",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "pending_review",
     "reason": "Prime page identity mismatch"
   },
   {
     "prime_id": "0S0WXS1U1QJ8MTVB4G4NWZTHTQ",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "pending_review",
     "reason": "Prime page identity mismatch"
   },
   {
-    "prime_id": "B0HLWDXTXK",
+    "prime_id": "B0HKV3935R",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "pending_review",
     "reason": "Prime page identity mismatch"
   },
   {
-    "prime_id": "0MIN86QA8YWO47JNMTNH1NYTKE",
+    "prime_id": "0I1BQWD7V19PWA982Y1X2NL75Z",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
     "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0FTEHMI8RK34G5BFPA1NRSM4TC",
+    "prime_id": "0LQZQRUFN4NO40JA28LNBN5CRT",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0F8WPXEIMAO69VX0NXOVFW52I1",
+    "prime_id": "0G0V1UO5XV9J7LF8X3FZJMZ17Z",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0JBLUL93LB59SC0952FOUKW12K",
+    "prime_id": "0IIDK304BRI2F4Y02Q6DJC3BJ3",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0JRZLO4QTYXGBBQWGCQ0LF4W5H",
+    "prime_id": "0M59V1D4WK6KRG8BGMPJO2S7CJ",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0LPJITUUG4OPFN23EQ16P5SH3I",
+    "prime_id": "0R1ETH5EBE58UENME7UZD3F0LX",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   },
   {
-    "prime_id": "0J0SQMKFG51K9S3UTU9SDEMT7D",
+    "prime_id": "0PUNYDA9C28GILWWF5TBB6H34A",
     "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-    "discovered_at": "2026-12-01T21:12:27+00:00",
-    "status": "pending_review",
-    "reason": "possible existing series/new season; identity needs confirmation"
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0RQUV5SFQYCPBKS6VZSLN4AAZT",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0QX0P3S8XUE1CR5B5ME00AF85A",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0FZ4OJOJABM5GMS5EU9TTE1KIK",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0KS12Z5Q5MGFYBXUW7Z5BA60ZL",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0LASAR3ATJ0Z6J8IQO3VRZERW4",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0TVL0IPPLXF7SQBFU4KW3BZTH8",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0LPJIPC5SWGD5L8A0S4J3A5LVK",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
+  },
+  {
+    "prime_id": "0LTUVKFI7HWWB832425AO35GII",
+    "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+    "discovered_at": "2026-12-03T02:26:27+00:00",
+    "status": "verified_public_prime_page"
   }
 ]

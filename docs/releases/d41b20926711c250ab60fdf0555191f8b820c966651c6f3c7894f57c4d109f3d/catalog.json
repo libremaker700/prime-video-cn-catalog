@@ -1,7 +1,7 @@
 {
   "schema": "prime-video-cn-catalog/1",
-  "generated_at": "2026-12-01T21:12:34+00:00",
-  "item_count": 269,
+  "generated_at": "2026-12-03T02:26:44+00:00",
+  "item_count": 283,
   "items": [
     {
       "id": "seed:the-tomorrow-war",
@@ -2699,7 +2699,7 @@
       ],
       "updated_at": "2026-10-30T00:53:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:12:17+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:13+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:53:01+00:00"
     },
@@ -2909,7 +2909,7 @@
       ],
       "updated_at": "2026-10-30T00:53:07+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:12:21+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:19+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.6159cf4c-78ee-4efd-80e7-f6e055bfeebd",
       "metadata_checked_at": "2026-10-30T00:53:07+00:00"
@@ -4642,7 +4642,7 @@
       ],
       "updated_at": "2026-11-14T04:05:43+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:11:58+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:57+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.674c80d4-49b4-4707-bf8d-b017e9ea90e6",
       "metadata_checked_at": "2026-11-14T04:05:43+00:00"
@@ -6226,7 +6226,7 @@
       ],
       "updated_at": "2026-10-30T00:39:02+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:12:15+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:09+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:39:02+00:00"
     },
@@ -7577,7 +7577,7 @@
       ],
       "updated_at": "2026-11-13T04:11:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:11:50+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:48+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.da5ce776-2d19-4228-bc36-88581e0bf429",
       "metadata_checked_at": "2026-11-13T04:11:01+00:00"
@@ -8136,7 +8136,7 @@
       ],
       "updated_at": "2026-11-21T04:09:03+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:11:44+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:41+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-21T04:09:03+00:00",
       "synopsis_status": "ok",
@@ -8713,7 +8713,7 @@
       "updated_at": "2026-11-13T04:13:09+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "name_checked_at": "2026-10-29T15:52:36+00:00",
-      "metadata_attempted_at": "2026-12-01T21:11:50+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:49+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-13T04:13:09+00:00"
     },
@@ -9461,9 +9461,11 @@
       "original_title": "Der Greif",
       "english_title": "Der Greif",
       "display_name_zh": "狮鹫",
-      "name_status": "existing_app_curated_not_fresh_web_verified",
+      "name_status": "verified_title_sources",
       "prime_official_name_zh": "狮鹫》- 第一季",
-      "aliases_zh": [],
+      "aliases_zh": [
+        "狮鹫"
+      ],
       "synopsis_zh": "",
       "synopsis_source_type": null,
       "details": {
@@ -9527,13 +9529,19 @@
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0LYNRJWRK3M0VQQLS0IRI7NU88",
           "retrieved_at": "2026-11-28T04:18:12+00:00"
+        },
+        {
+          "type": "tavily_retrieved_encyclopedia_page",
+          "url": "https://baike.baidu.com/item/%E7%8B%AE%E9%B9%AB/63119663",
+          "retrieved_at": "2026-12-01T21:58:21+00:00"
         }
       ],
       "updated_at": "2026-11-28T04:18:13+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "metadata_attempted_at": "2026-11-28T04:18:13+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-28T04:18:13+00:00"
+      "metadata_checked_at": "2026-11-28T04:18:13+00:00",
+      "name_checked_at": "2026-12-01T21:58:21+00:00"
     },
     {
       "id": "prime:B0DGNX438P",
@@ -9789,13 +9797,13 @@
           "official_title_zh": "Clifford the Big Red Dog - Season 2",
           "year": 2020,
           "release_date": "2020年5月21日",
-          "official_checked_at": "2026-12-01T21:12:22+00:00",
+          "official_checked_at": "2026-12-03T02:26:21+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-              "retrieved_at": "2026-12-01T21:12:22+00:00"
+              "retrieved_at": "2026-12-03T02:26:21+00:00"
             }
           ],
           "synopsis_original": "Emily Elizabeth, Clifford, and all of Birdwell Island continue the adventures as they build the island’s first mini golf course, hang ten on some gnarly waves, and meet the cutest new puppy pal - Hudson! From gathering clues disguised as special agents to singing a sea shanty with the elusive Babette, the friends learn patience, teamwork, and that practice makes perfect when trying something new.",
@@ -9811,7 +9819,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3c55573cf7c0bc84b4afe91e51c232d7cf04660da282cf439ba76eb7279d80c4._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-01T21:12:23+00:00"
+            "retrieved_at": "2026-12-03T02:26:21+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9835,7 +9843,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/5aed5adaa44c9a54960c1f47374d0ab5175762ce491559a6a0a569b476cb86fc._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-01T21:12:23+00:00"
+            "retrieved_at": "2026-12-03T02:26:22+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9845,13 +9853,13 @@
           "official_link": "/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.1ebadd0a-6010-1c15-36f8-990b685f4921",
-          "official_checked_at": "2026-12-01T21:12:23+00:00",
+          "official_checked_at": "2026-12-03T02:26:22+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-              "retrieved_at": "2026-12-01T21:12:23+00:00"
+              "retrieved_at": "2026-12-03T02:26:22+00:00"
             }
           ],
           "synopsis_original": "Come along with Emily Elizabeth, Clifford, and their friends as they spend a day at the Birdwell Fun Fair, become hard hitting reporters, and build a cool clubhouse! From throwing a welcome party for a new islander to turning the sounds of a thunderstorm into a new song, the friends learn that they can always look to each other when they feel scared and the importance of enjoying today.",
@@ -9869,27 +9877,27 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-          "retrieved_at": "2026-12-01T21:12:23+00:00"
+          "retrieved_at": "2026-12-03T02:26:22+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RUQ85ACX38H2CYGZWPEJ5J9Q2",
-          "retrieved_at": "2026-12-01T21:12:22+00:00"
+          "retrieved_at": "2026-12-03T02:26:21+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-          "retrieved_at": "2026-12-01T21:12:22+00:00"
+          "retrieved_at": "2026-12-03T02:26:21+00:00"
         }
       ],
-      "updated_at": "2026-12-01T21:12:25+00:00",
+      "updated_at": "2026-12-03T02:26:26+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:12:25+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:26+00:00",
       "refresh_status": "partial",
       "prime_series_id": "amzn1.dv.gti.d67af1e5-6bf7-4c6b-bad5-1acd26bb28fa",
-      "metadata_checked_at": "2026-12-01T21:12:25+00:00",
+      "metadata_checked_at": "2026-12-03T02:26:26+00:00",
       "official_unmapped_seasons": [
         {
           "season": 1,
@@ -13475,7 +13483,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2002年6月20日",
       "genres": "动作片",
-      "metadata_attempted_at": "2026-12-01T21:12:16+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:10+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.4b0c9f3d-c948-408f-939e-4dcebd661bea",
       "year": 2002,
@@ -15442,7 +15450,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2023年2月28日",
       "genres": "剧情片 / 运动",
-      "metadata_attempted_at": "2026-12-01T21:11:45+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:41+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.b2ac0356-dbd2-4d0b-9840-4d627e72d8bc",
       "year": 2023,
@@ -16218,7 +16226,7 @@
       ],
       "updated_at": "2026-11-06T04:20:25+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-01T21:12:05+00:00",
+      "metadata_attempted_at": "2026-12-03T02:26:06+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.c1ed569e-ac5b-41fd-8e81-bb521ecdd9ec",
       "metadata_checked_at": "2026-11-06T04:20:25+00:00"
@@ -16409,7 +16417,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2025年10月8日",
       "genres": "剧情片 / 悬疑",
-      "metadata_attempted_at": "2026-12-01T21:11:46+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:42+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.cf680bd3-9747-48d3-bf82-935b585e3b69",
       "year": 2025,
@@ -18482,7 +18490,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0S0OIMOTSETYIWA2EVTWWH7JR9",
-          "retrieved_at": "2026-11-25T04:25:05+00:00"
+          "retrieved_at": "2026-12-03T02:25:25+00:00"
         }
       ],
       "original_title": null,
@@ -18494,7 +18502,7 @@
       "official_catalog_id": "amzn1.dv.gti.d945ef49-581e-4994-a83d-582c5d93d0c5",
       "year": 2023,
       "release_date": "2023年6月7日",
-      "official_checked_at": "2026-11-25T04:25:05+00:00",
+      "official_checked_at": "2026-12-03T02:25:25+00:00",
       "synopsis_zh": "诺亚被迫离开她的小镇、男友和朋友，搬进了她母亲的新丈夫的豪宅。在那里，她遇见了她的新继兄尼克，两人的性格从一开始就发生了碰撞。然而他们对彼此的吸引却渐渐演变成一段禁忌的恋情，在这期间，他们叛逆的性格和磨人的脾气颠覆了彼此的世界，并致使他们疯狂地坠入了爱河。",
       "synopsis_status": "ok",
       "synopsis_source_type": "prime_official",
@@ -18509,16 +18517,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/dd042466518894cdb3848a017422df924f4fd6d92dbe6dc253423ff690e1da15._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:05+00:00"
+        "retrieved_at": "2026-12-03T02:25:25+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "剧情片 / 爱情",
-      "metadata_attempted_at": "2026-11-25T04:25:05+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:25+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:05+00:00",
-      "updated_at": "2026-11-25T04:25:05+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:25+00:00",
+      "updated_at": "2026-12-03T02:25:25+00:00"
     },
     {
       "id": "prime:0HBE4W5I7RRPPPB63C8GBBZ5I8",
@@ -18639,7 +18647,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0H5X9VAJP3WU9CMN0CPCM63K2S",
-          "retrieved_at": "2026-11-25T04:25:06+00:00"
+          "retrieved_at": "2026-12-03T02:25:25+00:00"
         }
       ],
       "original_title": null,
@@ -18651,7 +18659,7 @@
       "official_catalog_id": "amzn1.dv.gti.21ee1ac6-e382-43f4-8939-0e76f98b6664",
       "year": 2024,
       "release_date": "2024年9月26日",
-      "official_checked_at": "2026-11-25T04:25:06+00:00",
+      "official_checked_at": "2026-12-03T02:25:25+00:00",
       "synopsis_original": "Follow the epic adventure of Roz, a robot that is shipwrecked on an island and must adapt to the harsh surroundings while becoming the adoptive parent of an orphaned gosling.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0H5X9VAJP3WU9CMN0CPCM63K2S",
       "synopsis_status": "translation_pending",
@@ -18665,16 +18673,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/9c98f49365f6451e02ed5fc2df5db2bfdbd3280675bc1af65b71148ab7bc7618._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:06+00:00"
+        "retrieved_at": "2026-12-03T02:25:26+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "动画 / 冒险片 / 科幻 / 奇幻",
-      "metadata_attempted_at": "2026-11-25T04:25:06+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:26+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:06+00:00",
-      "updated_at": "2026-11-25T04:25:06+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:26+00:00",
+      "updated_at": "2026-12-03T02:25:26+00:00"
     },
     {
       "id": "prime:0NLAW2HKBYAYY8MEVNVHRU22YY",
@@ -18691,7 +18699,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0NLAW2HKBYAYY8MEVNVHRU22YY",
-          "retrieved_at": "2026-11-25T04:25:07+00:00"
+          "retrieved_at": "2026-12-03T02:25:26+00:00"
         }
       ],
       "original_title": null,
@@ -18703,7 +18711,7 @@
       "official_catalog_id": "amzn1.dv.gti.8e7e2684-47e7-48cb-88bc-dd986d7e758a",
       "year": 2026,
       "release_date": "2026年5月7日",
-      "official_checked_at": "2026-11-25T04:25:07+00:00",
+      "official_checked_at": "2026-12-03T02:25:26+00:00",
       "synopsis_original": "Trapped in a cozy cabin by a blizzard, two couples ring in the New Year with a mysterious cocktail that strips away their inhibitions, turning their romantic getaway into chaos with a showdown of secrets, betrayals, and rapidly shifting loyalties.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0NLAW2HKBYAYY8MEVNVHRU22YY",
       "synopsis_status": "translation_pending",
@@ -18717,16 +18725,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3f7819be29e52f5dea7d44fa92d616bfc6cf2844f5e086a654d697d08cd96bd9._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:07+00:00"
+        "retrieved_at": "2026-12-03T02:25:27+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "喜剧 / 剧情片",
-      "metadata_attempted_at": "2026-11-25T04:25:07+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:27+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:07+00:00",
-      "updated_at": "2026-11-25T04:25:07+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:27+00:00",
+      "updated_at": "2026-12-03T02:25:27+00:00"
     },
     {
       "id": "prime:0NRT15S2XG06SG5HBV5NQAW3E3",
@@ -18796,7 +18804,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0MK3JNWBGKXSGBX9L4DTTR8DAQ",
-          "retrieved_at": "2026-11-25T04:25:08+00:00"
+          "retrieved_at": "2026-12-03T02:25:27+00:00"
         }
       ],
       "original_title": null,
@@ -18808,7 +18816,7 @@
       "official_catalog_id": "amzn1.dv.gti.7d0961d9-a70a-433a-a211-b8c592f49452",
       "year": 2026,
       "release_date": "2026年8月25日",
-      "official_checked_at": "2026-11-25T04:25:08+00:00",
+      "official_checked_at": "2026-12-03T02:25:27+00:00",
       "synopsis_zh": "改编自广受喜爱的同名小说，《最后的曙光》讲述了身患慢性疾病的大学生小莱（玛雅瑞菲科 饰）与母亲（伊娃朗格利亚 饰）一同前往马略卡岛度过夏天的故事。她在那里意外邂逅了胡利安（费尔南多林德斯 饰），并开始学会活在当下。然而，随着病情不断恶化，尘封多年的家族秘密也逐渐浮出水面，一切美好都可能在夏天结束前分崩离析。",
       "synopsis_status": "ok",
       "synopsis_source_type": "prime_official",
@@ -18823,16 +18831,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/7a4b63f4c48773e53df95d29af7e9d1e4b7d8123389e8df23ef8f2e0c9031dd2._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:08+00:00"
+        "retrieved_at": "2026-12-03T02:25:28+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "爱情",
-      "metadata_attempted_at": "2026-11-25T04:25:08+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:28+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:08+00:00",
-      "updated_at": "2026-11-25T04:25:08+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:28+00:00",
+      "updated_at": "2026-12-03T02:25:28+00:00"
     },
     {
       "id": "prime:0J7KDQGM6UL68V6DPCDJHQLREI",
@@ -18849,7 +18857,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0J7KDQGM6UL68V6DPCDJHQLREI",
-          "retrieved_at": "2026-11-25T04:25:09+00:00"
+          "retrieved_at": "2026-12-03T02:25:28+00:00"
         }
       ],
       "original_title": null,
@@ -18861,7 +18869,7 @@
       "official_catalog_id": "amzn1.dv.gti.447b9d0b-5e44-428f-82d3-65f474462bfa",
       "year": 2001,
       "release_date": "2001年8月30日",
-      "official_checked_at": "2026-11-25T04:25:09+00:00",
+      "official_checked_at": "2026-12-03T02:25:28+00:00",
       "synopsis_original": "Siblings driving home through isolated countryside for spring break encounter a flesh-eating creature in the midst of its ritualistic eating spree.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0J7KDQGM6UL68V6DPCDJHQLREI",
       "synopsis_status": "translation_pending",
@@ -18875,16 +18883,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/e930dbd5d0453460f6ca8e8007bd6104382f6413a81615802b62c1883ee1f180._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:09+00:00"
+        "retrieved_at": "2026-12-03T02:25:29+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "冒险片 / 剧情片 / 恐怖内容 / 悬疑",
-      "metadata_attempted_at": "2026-11-25T04:25:09+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:29+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:09+00:00",
-      "updated_at": "2026-11-25T04:25:09+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:29+00:00",
+      "updated_at": "2026-12-03T02:25:29+00:00"
     },
     {
       "id": "prime:0J71TVVX2R7ISTOIVFTXIC4US8",
@@ -20034,7 +20042,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JP3YPUKPPI2J2DUBNLKW6Z9KH",
-          "retrieved_at": "2026-11-25T04:25:19+00:00"
+          "retrieved_at": "2026-12-03T02:25:39+00:00"
         }
       ],
       "original_title": null,
@@ -20046,7 +20054,7 @@
       "official_catalog_id": "amzn1.dv.gti.4cb6e930-1e02-f6e1-def5-aee29db2e131",
       "year": 2009,
       "release_date": "2009年2月5日",
-      "official_checked_at": "2026-11-25T04:25:19+00:00",
+      "official_checked_at": "2026-12-03T02:25:39+00:00",
       "synopsis_original": "An orphaned girl is sent to live with her eccentric uncle and becomes embroiled in a long-standing feud between fantastical families.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0JP3YPUKPPI2J2DUBNLKW6Z9KH",
       "synopsis_status": "translation_pending",
@@ -20060,16 +20068,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/862c0f3e156fbe80907a9efc9c06346bb2e63f3111fce7181b29e121ecbefe3a._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:20+00:00"
+        "retrieved_at": "2026-12-03T02:25:39+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "儿童 / 奇幻 / 冒险片",
-      "metadata_attempted_at": "2026-11-25T04:25:20+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:39+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:20+00:00",
-      "updated_at": "2026-11-25T04:25:20+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:39+00:00",
+      "updated_at": "2026-12-03T02:25:39+00:00"
     },
     {
       "id": "prime:0KIGMC6N9VCRTOSEGV2PS25N0K",
@@ -20555,19 +20563,19 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JK1HA6MPXLYO5BJYXC61PGLSD",
-          "retrieved_at": "2026-11-25T04:25:11+00:00"
+          "retrieved_at": "2026-12-03T02:25:29+00:00"
         }
       ],
       "original_title": null,
       "aliases_zh": [],
       "details": {
         "release_date": "1991年7月2日",
-        "genres": "科幻 / 动作片 / 悬疑"
+        "genres": "动作片 / 科幻 / 悬疑"
       },
       "official_catalog_id": "amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d",
       "year": 1991,
       "release_date": "1991年7月2日",
-      "official_checked_at": "2026-11-25T04:25:11+00:00",
+      "official_checked_at": "2026-12-03T02:25:29+00:00",
       "synopsis_original": "Sarah Connor's ordeal is only just beginning as she struggles to protect her son John, the future leader of the human resistance against the machines, from a new Terminator.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0JK1HA6MPXLYO5BJYXC61PGLSD",
       "synopsis_status": "translation_pending",
@@ -20581,16 +20589,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/1e16ac5389c47670eeb4f74979576dde3c1e0e3683edb96e0771b8abc521b856._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:11+00:00"
+        "retrieved_at": "2026-12-03T02:25:30+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "科幻 / 动作片 / 悬疑",
-      "metadata_attempted_at": "2026-11-25T04:25:11+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:30+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:11+00:00",
-      "updated_at": "2026-11-25T04:25:11+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:30+00:00",
+      "updated_at": "2026-12-03T02:25:30+00:00"
     },
     {
       "id": "prime:0IUGS56V361WRU60PCC5XH5D8Z",
@@ -21279,13 +21287,13 @@
           "official_title_zh": "Ghosts S1 - Season 1",
           "year": 2021,
           "release_date": "2021年10月6日",
-          "official_checked_at": "2026-11-25T04:25:12+00:00",
+          "official_checked_at": "2026-12-03T02:25:31+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0SK43U2MV4680KNTSEY6Q4D4DL",
-              "retrieved_at": "2026-11-25T04:25:12+00:00"
+              "retrieved_at": "2026-12-03T02:25:31+00:00"
             }
           ],
           "synopsis_original": "A young couple inherit a beautiful country house, only to find that it's both falling apart and inhabited by the ghosts of previous residents.",
@@ -21301,7 +21309,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/a25b5f1bb1679b8e885a80488e1b4aaed486246cd0e7e0f3a6cafab814c480b9._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:12+00:00"
+            "retrieved_at": "2026-12-03T02:25:31+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -21318,13 +21326,13 @@
           "official_title_zh": "Ghosts S2 - Season 2",
           "year": 2022,
           "release_date": "2022年9月28日",
-          "official_checked_at": "2026-11-25T04:25:14+00:00",
+          "official_checked_at": "2026-12-03T02:25:32+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0IHPWHBISTUF7JWEEQT6YPI3XT",
-              "retrieved_at": "2026-11-25T04:25:14+00:00"
+              "retrieved_at": "2026-12-03T02:25:32+00:00"
             }
           ],
           "synopsis_original": "A young couple inherits a huge rundown country estate, only to find it is teeming with ghosts.",
@@ -21339,7 +21347,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/f05a3b4e877dbc3303cadde584886c4480bc0fabcbdf6a9d356929a086e2aef7._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:14+00:00"
+            "retrieved_at": "2026-12-03T02:25:33+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -21355,13 +21363,13 @@
           "official_title_zh": "Ghosts - Season 3",
           "year": 2024,
           "release_date": "2024年2月14日",
-          "official_checked_at": "2026-11-25T04:25:15+00:00",
+          "official_checked_at": "2026-12-03T02:25:33+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TMUWGXMB8ZTV7E8A548WR7B58",
-              "retrieved_at": "2026-11-25T04:25:15+00:00"
+              "retrieved_at": "2026-12-03T02:25:33+00:00"
             }
           ],
           "synopsis_original": "In Ghosts' third season, Samantha, Jay, and the ghosts reel from the departure of one of their own after a mysterious suck-off at the end of season two. Meanwhile, Isaac plans his upcoming nuptials with Nigel, Jay moves forward with planning his new restaurant, and Pete faces the return of an unexpected (and unwelcome) figure from his past which promises to upset the balance of the whole house.",
@@ -21376,7 +21384,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3743987bcdfe583b12edca640fbdf3e76f937d0aac68009e2936d38196fd0d65._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:15+00:00"
+            "retrieved_at": "2026-12-03T02:25:34+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -21392,13 +21400,13 @@
           "official_title_zh": "Ghosts: Season 4",
           "year": 2024,
           "release_date": "2024年10月16日",
-          "official_checked_at": "2026-11-25T04:25:16+00:00",
+          "official_checked_at": "2026-12-03T02:25:35+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TUGN03NQ2VWH2R2D8V7GK31IX",
-              "retrieved_at": "2026-11-25T04:25:16+00:00"
+              "retrieved_at": "2026-12-03T02:25:35+00:00"
             }
           ],
           "synopsis_original": "A young couple inherits a huge rundown country estate, only to find it is teeming with ghosts.",
@@ -21413,7 +21421,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/30e391d3008ee513edd1deec2a147661c8cf670786f229ccbbd2001f0a942a83._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:16+00:00"
+            "retrieved_at": "2026-12-03T02:25:35+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -21426,31 +21434,31 @@
           "id": "prime:0SK43U2MV4680KNTSEY6Q4D4DL:s5",
           "synopsis_status": "translation_pending",
           "official_id": "0QPKGXIEH7OHC0MWW7STA5N5PX",
-          "official_title_zh": "Ghosts: Season 5",
+          "official_title_zh": "Season 5",
           "year": 2025,
           "release_date": "2025年10月15日",
-          "official_checked_at": "2026-11-25T04:25:17+00:00",
+          "official_checked_at": "2026-12-03T02:25:36+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0QPKGXIEH7OHC0MWW7STA5N5PX",
-              "retrieved_at": "2026-11-25T04:25:17+00:00"
+              "retrieved_at": "2026-12-03T02:25:36+00:00"
             }
           ],
-          "synopsis_original": "Season Five of the hit comedy series Ghosts picks up where we left off, with Sam and the ghosts trying to save Jay from a deal with the devil. In addition this year will deal with themes of sacrifice and struggle as our ghosts attempt to guide their Livings to success, in life and business.",
+          "synopsis_original": "In season 5 of GHOSTS, Sam, Jay, and their spirited housemates return for more hilarious hauntings and heartfelt moments. From unexpected visitors to wild new adventures, the gang faces quirky challenges that test their bonds and bring laughter.",
           "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0QPKGXIEH7OHC0MWW7STA5N5PX",
           "poster": {
-            "path": "images/512151bc7577591637be0a14b02302985198435e3dba17e78e1e6a1245defc21.jpg",
-            "sha256": "512151bc7577591637be0a14b02302985198435e3dba17e78e1e6a1245defc21",
+            "path": "images/3fe251deeb990e3504f882ffe834582a5b8c969e52fcf2e1e1157a645158dbda.jpg",
+            "sha256": "3fe251deeb990e3504f882ffe834582a5b8c969e52fcf2e1e1157a645158dbda",
             "width": 1280,
             "height": 720,
             "scope": "season",
             "season_number": 5,
-            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/30e391d3008ee513edd1deec2a147661c8cf670786f229ccbbd2001f0a942a83._SX1280_FMjpg_.jpg",
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/d745cc9602ecba14a253223a14eef290d9f4e3f0e8490d833dbc3c882170ba51._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:17+00:00"
+            "retrieved_at": "2026-12-03T02:25:37+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -21463,31 +21471,31 @@
           "id": "prime:0SK43U2MV4680KNTSEY6Q4D4DL:s6",
           "synopsis_status": "translation_pending",
           "official_id": "0TP7CQRMBVGF0JUDHIUGPGJD6I",
-          "official_title_zh": "Ghosts - Season 6",
+          "official_title_zh": "Ghosts: Season 6",
           "year": 2026,
           "release_date": "2026年10月28日",
-          "official_checked_at": "2026-11-25T04:25:18+00:00",
+          "official_checked_at": "2026-12-03T02:25:38+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TP7CQRMBVGF0JUDHIUGPGJD6I",
-              "retrieved_at": "2026-11-25T04:25:18+00:00"
+              "retrieved_at": "2026-12-03T02:25:38+00:00"
             }
           ],
-          "synopsis_original": "A young couple inherits a huge rundown country estate, only to find it is teeming with ghosts.",
+          "synopsis_original": "In the wake of Pete's disappearance, Kyle moves in to help Jay navigate life with the ghosts while Sam is in Australia for the filming of her movie. New arrivals, old wounds and unexpected revelations test the ghosts' relationships with each other and the Livings.",
           "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0TP7CQRMBVGF0JUDHIUGPGJD6I",
           "poster": {
-            "path": "images/7b6e8df5382ed1f5e5bc9d41a7a72cadc0e1a19184b97c90d0b2c4b2ce4ae529.jpg",
-            "sha256": "7b6e8df5382ed1f5e5bc9d41a7a72cadc0e1a19184b97c90d0b2c4b2ce4ae529",
+            "path": "images/1e9a64973412b774782a868f0b421856e5508ca3aad25d10c7f0e6155dfcef19.jpg",
+            "sha256": "1e9a64973412b774782a868f0b421856e5508ca3aad25d10c7f0e6155dfcef19",
             "width": 1280,
             "height": 720,
             "scope": "season",
             "season_number": 6,
-            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/e33a58f30543a2ebbbd44d18f7c8bd9d0fdae4227c1fff94aee67febfef1d53f._SX1280_FMjpg_.jpg",
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/b5ba2870b53210a75bb1bbcaeb3384b67d0d15f08b6387db8b58eabc10a07b7f._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:19+00:00"
+            "retrieved_at": "2026-12-03T02:25:38+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -21498,37 +21506,37 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0SK43U2MV4680KNTSEY6Q4D4DL",
-          "retrieved_at": "2026-11-25T04:25:12+00:00"
+          "retrieved_at": "2026-12-03T02:25:31+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TMUWGXMB8ZTV7E8A548WR7B58",
-          "retrieved_at": "2026-11-25T04:25:15+00:00"
+          "retrieved_at": "2026-12-03T02:25:33+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TUGN03NQ2VWH2R2D8V7GK31IX",
-          "retrieved_at": "2026-11-25T04:25:16+00:00"
+          "retrieved_at": "2026-12-03T02:25:35+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0QPKGXIEH7OHC0MWW7STA5N5PX",
-          "retrieved_at": "2026-11-25T04:25:17+00:00"
+          "retrieved_at": "2026-12-03T02:25:36+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TP7CQRMBVGF0JUDHIUGPGJD6I",
-          "retrieved_at": "2026-11-25T04:25:18+00:00"
+          "retrieved_at": "2026-12-03T02:25:38+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0IHPWHBISTUF7JWEEQT6YPI3XT",
-          "retrieved_at": "2026-11-25T04:25:14+00:00"
+          "retrieved_at": "2026-12-03T02:25:32+00:00"
         }
       ],
       "original_title": null,
@@ -21536,10 +21544,10 @@
       "details": {},
       "prime_series_id": "amzn1.dv.gti.e2642313-a363-4213-b563-cf0f32316369",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "metadata_attempted_at": "2026-11-25T04:25:19+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:38+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:19+00:00",
-      "updated_at": "2026-11-25T04:25:19+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:38+00:00",
+      "updated_at": "2026-12-03T02:25:38+00:00"
     },
     {
       "id": "prime:0SKUH5C5ZNZ164EANAQA1LK4N5",
@@ -21556,7 +21564,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0SKUH5C5ZNZ164EANAQA1LK4N5",
-          "retrieved_at": "2026-11-25T04:25:04+00:00"
+          "retrieved_at": "2026-12-03T02:24:57+00:00"
         }
       ],
       "original_title": null,
@@ -21568,7 +21576,7 @@
       "official_catalog_id": "amzn1.dv.gti.e2bc1ee9-9f24-c0f0-ebe8-72efd6b24d81",
       "year": 2021,
       "release_date": "2021年1月14日",
-      "official_checked_at": "2026-11-25T04:25:04+00:00",
+      "official_checked_at": "2026-12-03T02:24:57+00:00",
       "synopsis_original": "A hardened Arizona rancher tries to protect an 11-year-old migrant boy fleeing from a ruthless drug cartel.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0SKUH5C5ZNZ164EANAQA1LK4N5",
       "synopsis_status": "translation_pending",
@@ -21582,16 +21590,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3940c2f7e3e749dd457aea16a7c2060f50e83517da6acd621d05d66456c5bbf3._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-25T04:25:04+00:00"
+        "retrieved_at": "2026-12-03T02:24:57+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "剧情片 / 动作片 / 悬疑",
-      "metadata_attempted_at": "2026-11-25T04:25:04+00:00",
+      "metadata_attempted_at": "2026-12-03T02:24:57+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:04+00:00",
-      "updated_at": "2026-11-25T04:25:04+00:00"
+      "metadata_checked_at": "2026-12-03T02:24:57+00:00",
+      "updated_at": "2026-12-03T02:24:57+00:00"
     },
     {
       "id": "prime:0HG0HEORRIS0WGLZ9L13VD2JO8",
@@ -22217,8 +22225,8 @@
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "喜剧",
-      "metadata_attempted_at": "2026-11-25T04:24:33+00:00",
-      "refresh_status": "checked",
+      "metadata_attempted_at": "2026-12-03T02:24:51+00:00",
+      "refresh_status": "failed",
       "metadata_checked_at": "2026-11-25T04:24:33+00:00",
       "updated_at": "2026-11-25T04:24:33+00:00"
     },
@@ -22393,13 +22401,13 @@
           "official_title_zh": "Hart of Dixie: The Complete First Season",
           "year": 2011,
           "release_date": "2011年9月25日",
-          "official_checked_at": "2026-11-25T04:24:36+00:00",
+          "official_checked_at": "2026-12-03T02:24:52+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0G9DYFO554YR2AITRX7FXMY49A",
-              "retrieved_at": "2026-11-25T04:24:36+00:00"
+              "retrieved_at": "2026-12-03T02:24:52+00:00"
             }
           ],
           "synopsis_original": "Rachel Bilson leads a stellar ensemble cast in this fish-out-of-water comedic drama about small-town living, big-city attitudes and love triangles.",
@@ -22415,7 +22423,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/970655311798f48efdb2cdabb1f9adda086e051f36ef41b4b6da7865e66044ea._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:36+00:00"
+            "retrieved_at": "2026-12-03T02:24:53+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -22432,13 +22440,13 @@
           "official_title_zh": "Hart of Dixie: The Complete Second Season",
           "year": 2012,
           "release_date": "2012年10月1日",
-          "official_checked_at": "2026-11-25T04:24:37+00:00",
+          "official_checked_at": "2026-12-03T02:24:54+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0QOHSI65ZTW5UQRGOJISO74YU3",
-              "retrieved_at": "2026-11-25T04:24:37+00:00"
+              "retrieved_at": "2026-12-03T02:24:54+00:00"
             }
           ],
           "synopsis_original": "Rachel Bilson leads a stellar ensemble cast in this fish-out-of-water comedic drama about small-town living, big-city attitudes and love triangles.",
@@ -22453,7 +22461,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/6ad660f15ed34ac2b8e5d38e11b77581818d14c63e5e522dad53e889a3325880._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:37+00:00"
+            "retrieved_at": "2026-12-03T02:24:54+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22469,13 +22477,13 @@
           "official_title_zh": "Hart of Dixie: Season 3",
           "year": 2013,
           "release_date": "2013年10月6日",
-          "official_checked_at": "2026-11-25T04:24:38+00:00",
+          "official_checked_at": "2026-12-03T02:24:55+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0HOK6X3XK1MWF3NDWOTNPHDZEJ",
-              "retrieved_at": "2026-11-25T04:24:38+00:00"
+              "retrieved_at": "2026-12-03T02:24:55+00:00"
             }
           ],
           "synopsis_original": "Rachel Bilson leads a stellar ensemble cast in this fish-out-of-water comedic drama about small-town living, big-city attitudes and complicated love triangles.",
@@ -22490,7 +22498,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/1a404f1a255b8cd062835d4e124be9cea8f83cf91ebc718abd4f6d891a3ae233._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:38+00:00"
+            "retrieved_at": "2026-12-03T02:24:55+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22506,13 +22514,13 @@
           "official_title_zh": "Hart of Dixie: The Complete Fourth Season",
           "year": 2014,
           "release_date": "2014年12月14日",
-          "official_checked_at": "2026-11-25T04:24:39+00:00",
+          "official_checked_at": "2026-12-03T02:24:56+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0M6IL90UU14D6FEZ44NXZSPJGM",
-              "retrieved_at": "2026-11-25T04:24:39+00:00"
+              "retrieved_at": "2026-12-03T02:24:56+00:00"
             }
           ],
           "synopsis_original": "Rachel Bilson leads a stellar ensemble cast in this fish-out-of-water comedic drama about small-town living, big-city attitudes and complicated love triangles.",
@@ -22527,7 +22535,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/307b6b4492fc95ae436be611b9df1b6b0589702034d4875373fe55ecc3a9daa0._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:39+00:00"
+            "retrieved_at": "2026-12-03T02:24:56+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22538,25 +22546,25 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0G9DYFO554YR2AITRX7FXMY49A",
-          "retrieved_at": "2026-11-25T04:24:36+00:00"
+          "retrieved_at": "2026-12-03T02:24:52+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0QOHSI65ZTW5UQRGOJISO74YU3",
-          "retrieved_at": "2026-11-25T04:24:37+00:00"
+          "retrieved_at": "2026-12-03T02:24:54+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0HOK6X3XK1MWF3NDWOTNPHDZEJ",
-          "retrieved_at": "2026-11-25T04:24:38+00:00"
+          "retrieved_at": "2026-12-03T02:24:55+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0M6IL90UU14D6FEZ44NXZSPJGM",
-          "retrieved_at": "2026-11-25T04:24:39+00:00"
+          "retrieved_at": "2026-12-03T02:24:56+00:00"
         }
       ],
       "original_title": null,
@@ -22564,10 +22572,10 @@
       "details": {},
       "prime_series_id": "amzn1.dv.gti.12a9f6cb-290c-85c7-1dae-e8fa7efdf40e",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "metadata_attempted_at": "2026-11-25T04:24:39+00:00",
+      "metadata_attempted_at": "2026-12-03T02:24:56+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:24:39+00:00",
-      "updated_at": "2026-11-25T04:24:39+00:00"
+      "metadata_checked_at": "2026-12-03T02:24:56+00:00",
+      "updated_at": "2026-12-03T02:24:56+00:00"
     },
     {
       "id": "prime:0OH76CLO9I7QI0T14VZZ0P1KGP",
@@ -22588,13 +22596,13 @@
           "official_title_zh": "Criminal Minds, Season 1",
           "year": 2005,
           "release_date": "2005年9月21日",
-          "official_checked_at": "2026-11-25T04:24:40+00:00",
+          "official_checked_at": "2026-12-03T02:24:58+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0OH76CLO9I7QI0T14VZZ0P1KGP",
-              "retrieved_at": "2026-11-25T04:24:40+00:00"
+              "retrieved_at": "2026-12-03T02:24:58+00:00"
             }
           ],
           "synopsis_original": "In Season 1, Jason Gideon leads the BAU team along with fellow profilers Aaron Hotchner, Elle Greenway, Derek Morgan, and genius-geek Spencer Reid.",
@@ -22610,7 +22618,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/92134c8650b5e0a90516356f6e9f619ae253f4550e1ab5836b9c1f20872fbc56._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:41+00:00"
+            "retrieved_at": "2026-12-03T02:24:59+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -22627,13 +22635,13 @@
           "official_title_zh": "Criminal Minds, Season 2",
           "year": 2006,
           "release_date": "2006年9月19日",
-          "official_checked_at": "2026-11-25T04:24:42+00:00",
+          "official_checked_at": "2026-12-03T02:25:00+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0RUVM8OAN62GYSKOC28X90F3FJ",
-              "retrieved_at": "2026-11-25T04:24:42+00:00"
+              "retrieved_at": "2026-12-03T02:25:00+00:00"
             }
           ],
           "synopsis_original": "Season 2 of Criminal Minds begins where Season 1 leaves off with the conclusion of \"The Fisher King.\" Keith Carradine guest stars as a prolific serial killer who matches wits with Gideon. There is plenty for the members of the BAU team to deal with.",
@@ -22648,7 +22656,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:42+00:00"
+            "retrieved_at": "2026-12-03T02:25:00+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22664,13 +22672,13 @@
           "official_title_zh": "Criminal Minds, Season 3",
           "year": 2007,
           "release_date": "2007年9月25日",
-          "official_checked_at": "2026-11-25T04:24:43+00:00",
+          "official_checked_at": "2026-12-03T02:25:02+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0T57EMTV20OKBYO57Z0IRYWBV1",
-              "retrieved_at": "2026-11-25T04:24:43+00:00"
+              "retrieved_at": "2026-12-03T02:25:02+00:00"
             }
           ],
           "synopsis_original": "During Season 3, FBI profiler Gideon (Mandy Patinkin) begins to doubt his abilities and sanity in the aftermath of the murder of his girlfriend at the end of last season and ultimately leaves the BAU.",
@@ -22685,7 +22693,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:43+00:00"
+            "retrieved_at": "2026-12-03T02:25:02+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22701,13 +22709,13 @@
           "official_title_zh": "Criminal Minds, Season 4",
           "year": 2008,
           "release_date": "2008年9月23日",
-          "official_checked_at": "2026-11-25T04:24:45+00:00",
+          "official_checked_at": "2026-12-03T02:25:03+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0IHB45O6U6URQ3SIU0KGXJCH32",
-              "retrieved_at": "2026-11-25T04:24:45+00:00"
+              "retrieved_at": "2026-12-03T02:25:03+00:00"
             }
           ],
           "synopsis_original": "Season 4 begins with the aftermath of the explosive Season 3 cliffhanger involving a group of terrorists. Cases involving abused children, a cop killer, a modern day Road Warrior, and an Unsub who copies the murders of famous serial killers are just some of the high points of a truly dark season.",
@@ -22722,7 +22730,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:45+00:00"
+            "retrieved_at": "2026-12-03T02:25:03+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22738,13 +22746,13 @@
           "official_title_zh": "Criminal Minds, Season 5",
           "year": 2009,
           "release_date": "2009年9月22日",
-          "official_checked_at": "2026-11-25T04:24:46+00:00",
+          "official_checked_at": "2026-12-03T02:25:04+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0Q3RYY2YOK16NNC1X8CJOA3TJA",
-              "retrieved_at": "2026-11-25T04:24:46+00:00"
+              "retrieved_at": "2026-12-03T02:25:04+00:00"
             }
           ],
           "synopsis_original": "Season 5 delves deeper into the personal lives of the BAU team and also brings back many of the show's most feared killers.",
@@ -22759,7 +22767,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:46+00:00"
+            "retrieved_at": "2026-12-03T02:25:04+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22775,13 +22783,13 @@
           "official_title_zh": "Criminal Minds, Season 6",
           "year": 2010,
           "release_date": "2010年9月21日",
-          "official_checked_at": "2026-11-25T04:24:47+00:00",
+          "official_checked_at": "2026-12-03T02:25:06+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0INKE8DX35F29LX886RXN46KKA",
-              "retrieved_at": "2026-11-25T04:24:47+00:00"
+              "retrieved_at": "2026-12-03T02:25:06+00:00"
             }
           ],
           "synopsis_original": "The season begins where the fifth left off, with the BAU's search for the Prince of Darkness. Later, Rossi comes face to face with a case that has haunted him for years. Garcia reveals some of her personal life in order to help identify an unsub. JJ decides to leave the team after getting a new job offer, but may not be gone for good.",
@@ -22796,7 +22804,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:47+00:00"
+            "retrieved_at": "2026-12-03T02:25:06+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22812,13 +22820,13 @@
           "official_title_zh": "Criminal Minds, Season 07",
           "year": 2011,
           "release_date": "2011年9月20日",
-          "official_checked_at": "2026-11-25T04:24:48+00:00",
+          "official_checked_at": "2026-12-03T02:25:07+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0JDR58E3VJOVAEX3W1PJFE7PEG",
-              "retrieved_at": "2026-11-25T04:24:48+00:00"
+              "retrieved_at": "2026-12-03T02:25:07+00:00"
             }
           ],
           "synopsis_original": "J.J. and Prentiss are back for Season 7 of Criminal Minds and so is the rest of the BAU team as they track down UnSubs across the country.",
@@ -22833,7 +22841,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/932ec905a114465b8d93936d2cd88fa2ec03567f0a428c8d194e8c261eeaca38._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:49+00:00"
+            "retrieved_at": "2026-12-03T02:25:07+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22849,13 +22857,13 @@
           "official_title_zh": "Criminal Minds, Season 08",
           "year": 2012,
           "release_date": "2012年9月25日",
-          "official_checked_at": "2026-11-25T04:24:50+00:00",
+          "official_checked_at": "2026-12-03T02:25:09+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0FRN897VCNVY8OKITTW02M0EGI",
-              "retrieved_at": "2026-11-25T04:24:50+00:00"
+              "retrieved_at": "2026-12-03T02:25:09+00:00"
             }
           ],
           "synopsis_original": "Season eight of the drama begins with Alex Blake's (Jeanne Tripplehorn) first case with the BAU, in which the team travels to Texas after an ambulance carrying an UnSub known as \"The Silencer\" overturns on a highway. Reid's personal and professional life collide as he becomes romantically attached to a scientist whom he only speaks to over the phone, but she may be harboring a dark secret.",
@@ -22870,7 +22878,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:50+00:00"
+            "retrieved_at": "2026-12-03T02:25:09+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22886,13 +22894,13 @@
           "official_title_zh": "Criminal Minds, Season 09",
           "year": 2013,
           "release_date": "2013年9月24日",
-          "official_checked_at": "2026-11-25T04:24:51+00:00",
+          "official_checked_at": "2026-12-03T02:25:10+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0JCF2XPIAOUDIZUUOX04QNMBBK",
-              "retrieved_at": "2026-11-25T04:24:51+00:00"
+              "retrieved_at": "2026-12-03T02:25:10+00:00"
             }
           ],
           "synopsis_original": "Guest stars for this season include Camryn Manheim, Fred Koehler, model Eva LaRue and more. And, Paget Brewster returns for the milestone 200th episode. Season 9 also features the directorial debut of series star Joe Mantegna (\"The Road Home\").",
@@ -22907,7 +22915,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:51+00:00"
+            "retrieved_at": "2026-12-03T02:25:10+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22923,13 +22931,13 @@
           "official_title_zh": "Criminal Minds, Season 10",
           "year": 2014,
           "release_date": "2014年9月30日",
-          "official_checked_at": "2026-11-25T04:24:52+00:00",
+          "official_checked_at": "2026-12-03T02:25:11+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0T69E67WPYWHJ2R8WJGBXP7YNE",
-              "retrieved_at": "2026-11-25T04:24:52+00:00"
+              "retrieved_at": "2026-12-03T02:25:11+00:00"
             }
           ],
           "synopsis_original": "Short Description Not Available",
@@ -22944,7 +22952,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/56d580803e31d847f0994e0643eafb96168e8aab5d23a3f0815b766b073a8ff1._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:53+00:00"
+            "retrieved_at": "2026-12-03T02:25:12+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22960,13 +22968,13 @@
           "official_title_zh": "Criminal Minds, Season 11",
           "year": 2015,
           "release_date": "2015年9月29日",
-          "official_checked_at": "2026-11-25T04:24:54+00:00",
+          "official_checked_at": "2026-12-03T02:25:13+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0RFC9VIBFGV9OMQGAIKQXWBM88",
-              "retrieved_at": "2026-11-25T04:24:54+00:00"
+              "retrieved_at": "2026-12-03T02:25:13+00:00"
             }
           ],
           "synopsis_original": "Short Description Not Available",
@@ -22981,7 +22989,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/56d580803e31d847f0994e0643eafb96168e8aab5d23a3f0815b766b073a8ff1._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:54+00:00"
+            "retrieved_at": "2026-12-03T02:25:13+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -22997,13 +23005,13 @@
           "official_title_zh": "Criminal Minds, Season 12",
           "year": 2016,
           "release_date": "2016年9月27日",
-          "official_checked_at": "2026-11-25T04:24:55+00:00",
+          "official_checked_at": "2026-12-03T02:25:14+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0LHQ9IPKDIM2BUT8GLZONAHNNA",
-              "retrieved_at": "2026-11-25T04:24:55+00:00"
+              "retrieved_at": "2026-12-03T02:25:14+00:00"
             }
           ],
           "synopsis_original": "In the 12th Season of Criminal Minds, Adam Rodriguez joins the cast as Luke Alvez, a new recruit to the BAU from the FBI’s Fugitive Task Force tasked with helping to capture one of the escaped killers from last season. Aisha Tyler, who plays Dr. Tara Lewis, becomes a series regular.",
@@ -23018,7 +23026,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:55+00:00"
+            "retrieved_at": "2026-12-03T02:25:14+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23034,13 +23042,13 @@
           "official_title_zh": "Criminal Minds, Season 13",
           "year": 2017,
           "release_date": "2017年9月26日",
-          "official_checked_at": "2026-11-25T04:24:57+00:00",
+          "official_checked_at": "2026-12-03T02:25:16+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0HEEEXW86VC6GFHGMNZGEH1H4U",
-              "retrieved_at": "2026-11-25T04:24:57+00:00"
+              "retrieved_at": "2026-12-03T02:25:16+00:00"
             }
           ],
           "synopsis_original": "In Season 13, the BAU team recovers from a coordinated strike against them that occurred while hunting down their arch nemesis, Mr. Scratch, and suffers a tragic loss. Also, SSA Matt Simmons (Daniel Henney) assists the Team with rescuing one of their own, and Dr. Reid works to re-integrate with the team following his prison stay as they take on some of their most twisted cases yet.",
@@ -23055,7 +23063,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:57+00:00"
+            "retrieved_at": "2026-12-03T02:25:16+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23071,13 +23079,13 @@
           "official_title_zh": "Criminal Minds, Season 14",
           "year": 2018,
           "release_date": "2018年10月2日",
-          "official_checked_at": "2026-11-25T04:24:58+00:00",
+          "official_checked_at": "2026-12-03T02:25:17+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0KI8GIVR6AWBEHKH83HCO1H02Y",
-              "retrieved_at": "2026-11-25T04:24:58+00:00"
+              "retrieved_at": "2026-12-03T02:25:17+00:00"
             }
           ],
           "synopsis_original": "Season 14 of Criminal Minds picks up with Garcia and kidnapped by the mysterious cult, \"Believers,\" while the rest of the BAU is on a race against time to discover why their team is a target. Also, this season will explore the question of what defines a \"Family\" as familial bonds come into play for the team members at work, as well as in their lives outside the BAU.",
@@ -23092,7 +23100,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:58+00:00"
+            "retrieved_at": "2026-12-03T02:25:17+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23108,13 +23116,13 @@
           "official_title_zh": "Criminal Minds, Season 15",
           "year": 2020,
           "release_date": "2020年1月7日",
-          "official_checked_at": "2026-11-25T04:24:59+00:00",
+          "official_checked_at": "2026-12-03T02:25:18+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0RKZFWOSR1OPBY123P3O3TWZTE",
-              "retrieved_at": "2026-11-25T04:24:59+00:00"
+              "retrieved_at": "2026-12-03T02:25:18+00:00"
             }
           ],
           "synopsis_original": "During the 15th and final season of CRIMINAL MINDS, the Behavioral Analysis Unit embarks on an epic manhunt for \"The Chameleon,\" a.k.a Everett Lynch, a serial killer that escaped and nearly killed David Rossi (Joe Mantegna).",
@@ -23129,7 +23137,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:24:59+00:00"
+            "retrieved_at": "2026-12-03T02:25:18+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23145,13 +23153,13 @@
           "official_title_zh": "Criminal Minds - Season 16",
           "year": 2022,
           "release_date": "2022年11月23日",
-          "official_checked_at": "2026-11-25T04:25:00+00:00",
+          "official_checked_at": "2026-12-03T02:25:19+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0S5GI9NVSGOBT8ISSD3Y68UVWX",
-              "retrieved_at": "2026-11-25T04:25:00+00:00"
+              "retrieved_at": "2026-12-03T02:25:19+00:00"
             }
           ],
           "synopsis_original": "In Criminal Minds: Evolution, the FBI's elite team of criminal profilers come up against their greatest threat yet, an UnSub who has used the pandemic to build a network of other serial killers.",
@@ -23166,7 +23174,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3daed995cca1a9454658cc353b94175b1f9d07db2c36d2cc380d3db9a74688bb._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:00+00:00"
+            "retrieved_at": "2026-12-03T02:25:19+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23182,13 +23190,13 @@
           "official_title_zh": "Criminal Minds - Season 17",
           "year": 2024,
           "release_date": "2024年6月5日",
-          "official_checked_at": "2026-11-25T04:25:01+00:00",
+          "official_checked_at": "2026-12-03T02:25:20+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0MD4TNL7UZI9DJE0EOVWTR7NKT",
-              "retrieved_at": "2026-11-25T04:25:01+00:00"
+              "retrieved_at": "2026-12-03T02:25:20+00:00"
             }
           ],
           "synopsis_original": "The FBI's elite team of criminal profilers faces their greatest threat yet: an UnSub who built a network of serial killers during the pandemic.",
@@ -23203,7 +23211,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/feca7d1dc532ef9ee31fcf51e1adb33e09ec0fc44b1199928727ce62b7f567d1._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:01+00:00"
+            "retrieved_at": "2026-12-03T02:25:21+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23219,13 +23227,13 @@
           "official_title_zh": "Criminal Minds - Season 18",
           "year": 2025,
           "release_date": "2025年5月7日",
-          "official_checked_at": "2026-11-25T04:25:02+00:00",
+          "official_checked_at": "2026-12-03T02:25:22+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0SW83IXFKC44EOWCJ23CANUB29",
-              "retrieved_at": "2026-11-25T04:25:02+00:00"
+              "retrieved_at": "2026-12-03T02:25:22+00:00"
             }
           ],
           "synopsis_original": "The FBI's elite team of criminal profilers faces their greatest threat yet: an UnSub who built a network of serial killers during the pandemic.",
@@ -23240,7 +23248,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/932ec905a114465b8d93936d2cd88fa2ec03567f0a428c8d194e8c261eeaca38._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:02+00:00"
+            "retrieved_at": "2026-12-03T02:25:22+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23256,13 +23264,13 @@
           "official_title_zh": "Criminal Minds: Evolution - Season 19",
           "year": 2026,
           "release_date": "2026年5月27日",
-          "official_checked_at": "2026-11-25T04:25:03+00:00",
+          "official_checked_at": "2026-12-03T02:25:23+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0JCT1LTU75PV7YDCUSGILJHVJW",
-              "retrieved_at": "2026-11-25T04:25:03+00:00"
+              "retrieved_at": "2026-12-03T02:25:23+00:00"
             }
           ],
           "synopsis_original": "After Elias Voit is attacked, his followers wreak havoc nationwide.'s most elite profiling team - experts in analyzing criminal minds.",
@@ -23277,7 +23285,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/521af51d7bf33c4a224f46db384ee84fd494b708999488a6b49154eac60c5c69._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-25T04:25:04+00:00"
+            "retrieved_at": "2026-12-03T02:25:24+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23288,115 +23296,115 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0OH76CLO9I7QI0T14VZZ0P1KGP",
-          "retrieved_at": "2026-11-25T04:24:40+00:00"
+          "retrieved_at": "2026-12-03T02:24:58+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RUVM8OAN62GYSKOC28X90F3FJ",
-          "retrieved_at": "2026-11-25T04:24:42+00:00"
+          "retrieved_at": "2026-12-03T02:25:00+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0T57EMTV20OKBYO57Z0IRYWBV1",
-          "retrieved_at": "2026-11-25T04:24:43+00:00"
+          "retrieved_at": "2026-12-03T02:25:02+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0IHB45O6U6URQ3SIU0KGXJCH32",
-          "retrieved_at": "2026-11-25T04:24:45+00:00"
+          "retrieved_at": "2026-12-03T02:25:03+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0Q3RYY2YOK16NNC1X8CJOA3TJA",
-          "retrieved_at": "2026-11-25T04:24:46+00:00"
+          "retrieved_at": "2026-12-03T02:25:04+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0INKE8DX35F29LX886RXN46KKA",
-          "retrieved_at": "2026-11-25T04:24:47+00:00"
+          "retrieved_at": "2026-12-03T02:25:06+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JDR58E3VJOVAEX3W1PJFE7PEG",
-          "retrieved_at": "2026-11-25T04:24:48+00:00"
+          "retrieved_at": "2026-12-03T02:25:07+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0FRN897VCNVY8OKITTW02M0EGI",
-          "retrieved_at": "2026-11-25T04:24:50+00:00"
+          "retrieved_at": "2026-12-03T02:25:09+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JCF2XPIAOUDIZUUOX04QNMBBK",
-          "retrieved_at": "2026-11-25T04:24:51+00:00"
+          "retrieved_at": "2026-12-03T02:25:10+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0T69E67WPYWHJ2R8WJGBXP7YNE",
-          "retrieved_at": "2026-11-25T04:24:52+00:00"
+          "retrieved_at": "2026-12-03T02:25:11+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RFC9VIBFGV9OMQGAIKQXWBM88",
-          "retrieved_at": "2026-11-25T04:24:54+00:00"
+          "retrieved_at": "2026-12-03T02:25:13+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0LHQ9IPKDIM2BUT8GLZONAHNNA",
-          "retrieved_at": "2026-11-25T04:24:55+00:00"
+          "retrieved_at": "2026-12-03T02:25:14+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0HEEEXW86VC6GFHGMNZGEH1H4U",
-          "retrieved_at": "2026-11-25T04:24:57+00:00"
+          "retrieved_at": "2026-12-03T02:25:16+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0KI8GIVR6AWBEHKH83HCO1H02Y",
-          "retrieved_at": "2026-11-25T04:24:58+00:00"
+          "retrieved_at": "2026-12-03T02:25:17+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RKZFWOSR1OPBY123P3O3TWZTE",
-          "retrieved_at": "2026-11-25T04:24:59+00:00"
+          "retrieved_at": "2026-12-03T02:25:18+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0S5GI9NVSGOBT8ISSD3Y68UVWX",
-          "retrieved_at": "2026-11-25T04:25:00+00:00"
+          "retrieved_at": "2026-12-03T02:25:19+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0MD4TNL7UZI9DJE0EOVWTR7NKT",
-          "retrieved_at": "2026-11-25T04:25:01+00:00"
+          "retrieved_at": "2026-12-03T02:25:20+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0SW83IXFKC44EOWCJ23CANUB29",
-          "retrieved_at": "2026-11-25T04:25:02+00:00"
+          "retrieved_at": "2026-12-03T02:25:22+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JCT1LTU75PV7YDCUSGILJHVJW",
-          "retrieved_at": "2026-11-25T04:25:03+00:00"
+          "retrieved_at": "2026-12-03T02:25:23+00:00"
         }
       ],
       "original_title": null,
@@ -23404,10 +23412,10 @@
       "details": {},
       "prime_series_id": "amzn1.dv.gti.9d7571a2-2afb-47fc-8454-07ded3c2c6d9",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "metadata_attempted_at": "2026-11-25T04:25:04+00:00",
+      "metadata_attempted_at": "2026-12-03T02:25:24+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-11-25T04:25:04+00:00",
-      "updated_at": "2026-11-25T04:25:04+00:00"
+      "metadata_checked_at": "2026-12-03T02:25:24+00:00",
+      "updated_at": "2026-12-03T02:25:24+00:00"
     },
     {
       "id": "prime:0LF83MMDQN1BAB1WMMR6M28BM2",
@@ -25811,7 +25819,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RUIXUPXN7Y81XZNI33TAQ8ZF9",
-          "retrieved_at": "2026-11-30T13:48:22+00:00"
+          "retrieved_at": "2026-12-03T02:25:40+00:00"
         }
       ],
       "original_title": null,
@@ -25823,7 +25831,7 @@
       "official_catalog_id": "amzn1.dv.gti.d662a299-4839-4552-84c7-c2a01865b755",
       "year": 2024,
       "release_date": "2024年3月28日",
-      "official_checked_at": "2026-11-30T13:48:22+00:00",
+      "official_checked_at": "2026-12-03T02:25:40+00:00",
       "synopsis_original": "This fifth entry in the MonsterVerse franchise finds the almighty Kong and the fearsome Godzilla up against a colossal undiscovered threat hidden within our world, challenging their very existence â€\" and our own.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0RUIXUPXN7Y81XZNI33TAQ8ZF9",
       "synopsis_status": "translation_pending",
@@ -25837,14 +25845,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/57d900ab5a21ff26477a1fab15775da9a3fc936bf18f02d0a77ee1cdd30ecc49._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-11-30T13:48:22+00:00"
+        "retrieved_at": "2026-12-03T02:25:40+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "动作片 / 冒险片 / 奇幻 / 科幻",
-      "metadata_attempted_at": "2026-12-01T21:11:27+00:00",
-      "refresh_status": "failed"
+      "metadata_attempted_at": "2026-12-03T02:25:40+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-12-03T02:25:40+00:00",
+      "updated_at": "2026-12-03T02:25:40+00:00"
     },
     {
       "id": "prime:0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
@@ -26019,7 +26029,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0MIN86QA8YWO47JNMTNH1NYTKE",
-          "retrieved_at": "2026-12-01T21:12:31+00:00"
+          "retrieved_at": "2026-12-03T02:24:51+00:00"
         }
       ],
       "original_title": null,
@@ -26031,7 +26041,7 @@
       "official_catalog_id": "amzn1.dv.gti.7c5ad19b-f77c-4c19-a400-97b0eb4db52e",
       "year": 2025,
       "release_date": "2025年1月30日",
-      "official_checked_at": "2026-12-01T21:12:31+00:00",
+      "official_checked_at": "2026-12-03T02:24:51+00:00",
       "synopsis_original": "After a policeman and his police dog are fused together, Dog Man is born! His first order of business is to stop an evil cat on a crime spree.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0MIN86QA8YWO47JNMTNH1NYTKE",
       "synopsis_status": "translation_pending",
@@ -26045,12 +26055,688 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/6bc14248f4276b1a3b4d0e46a3b1c2e28183574515ac5030716f7f9b9910b1f3._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-12-01T21:12:31+00:00"
+        "retrieved_at": "2026-12-03T02:24:51+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 喜剧 / 动作片",
+      "metadata_attempted_at": "2026-12-03T02:24:51+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-12-03T02:24:51+00:00",
+      "updated_at": "2026-12-03T02:24:51+00:00"
+    },
+    {
+      "id": "prime:0I1BQWD7V19PWA982Y1X2NL75Z",
+      "slug": "prime-0i1bqwd7v19pwa982y1x2nl75z",
+      "prime_id": "0I1BQWD7V19PWA982Y1X2NL75Z",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Barbie: Fashion Fairytale",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Barbie: Fashion Fairytale",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0I1BQWD7V19PWA982Y1X2NL75Z",
+          "retrieved_at": "2026-12-03T02:26:31+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2010年9月13日",
+        "genres": "儿童 / 奇幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.30a9f746-2cb7-78b2-5efa-646f3dbb2687",
+      "year": 2010,
+      "release_date": "2010年9月13日",
+      "official_checked_at": "2026-12-03T02:26:31+00:00",
+      "synopsis_original": "Barbie feels like the world is against her when she finds herself dumped by Ken and fired from the film set for expressing her opinion, so she decides to visit her aunt at her design house in Paris. Unfortunately, her aunt is closing up shop as a new designer in town has been stealing her designs.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0I1BQWD7V19PWA982Y1X2NL75Z",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/650ce16be84a319e59d532c7b9a103585c674a03de1c5a4af01a4546c8ac884e.jpg",
+        "sha256": "650ce16be84a319e59d532c7b9a103585c674a03de1c5a4af01a4546c8ac884e",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/9db1d2dd3f976fb487193016e4994263676e19d00842e0ca7f3e8c603c871641._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:31+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 奇幻"
+    },
+    {
+      "id": "prime:0LQZQRUFN4NO40JA28LNBN5CRT",
+      "slug": "prime-0lqzqrufn4no40ja28lnbn5crt",
+      "prime_id": "0LQZQRUFN4NO40JA28LNBN5CRT",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "The Pout-Pout Fish",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "The Pout-Pout Fish",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0LQZQRUFN4NO40JA28LNBN5CRT",
+          "retrieved_at": "2026-12-03T02:26:32+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2026年3月19日",
+        "genres": "儿童 / 冒险片 / 喜剧"
+      },
+      "official_catalog_id": "amzn1.dv.gti.6f615a9c-7264-41a2-a1e9-f199c00c02e9",
+      "year": 2026,
+      "release_date": "2026年3月19日",
+      "official_checked_at": "2026-12-03T02:26:32+00:00",
+      "synopsis_original": "The Pout-Pout Fish is the hilarious and heartwarming story of an unlikely duo: Mr. Fish (Offerman) a pouty introvert and Pip (Oyama) an energetic sea dragon, who embark on a daunting quest to find a legendary fish to grant their wish to save their homes.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0LQZQRUFN4NO40JA28LNBN5CRT",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/59e1a7267c0cf61dfa8acb89b642a555b2c38fe363315d0e0281c4fb5aa5959a.jpg",
+        "sha256": "59e1a7267c0cf61dfa8acb89b642a555b2c38fe363315d0e0281c4fb5aa5959a",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/4def9cec0cb070586fe07b833f9e6c72d68b182d83cf422113b419744fec7bcf._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:32+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 冒险片 / 喜剧"
+    },
+    {
+      "id": "prime:0G0V1UO5XV9J7LF8X3FZJMZ17Z",
+      "slug": "prime-0g0v1uo5xv9j7lf8x3fzjmz17z",
+      "prime_id": "0G0V1UO5XV9J7LF8X3FZJMZ17Z",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Barbie in The 12 Dancing Princesses",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Barbie in The 12 Dancing Princesses",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0G0V1UO5XV9J7LF8X3FZJMZ17Z",
+          "retrieved_at": "2026-12-03T02:26:33+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2006年9月18日",
+        "genres": "儿童 / 奇幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.0ea9f702-c5bc-018a-5ab2-4312a992e2ef",
+      "year": 2006,
+      "release_date": "2006年9月18日",
+      "official_checked_at": "2026-12-03T02:26:33+00:00",
+      "synopsis_original": "Barbie stars as Princess Genevieve who, with her eleven sisters, discovers a magical world, saves their father's kingdom, and proves that the power of family can overcome all obstacles!",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0G0V1UO5XV9J7LF8X3FZJMZ17Z",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/5bada4fb205e52b2b6aa0bc7d5ba8cd619dc6a08366edab3f314dbf44026f1c8.jpg",
+        "sha256": "5bada4fb205e52b2b6aa0bc7d5ba8cd619dc6a08366edab3f314dbf44026f1c8",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/48701565699e66e37c8532213729add366f984bcf4bf367df4cb82f14a05722f._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:33+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 奇幻"
+    },
+    {
+      "id": "prime:0IIDK304BRI2F4Y02Q6DJC3BJ3",
+      "slug": "prime-0iidk304bri2f4y02q6djc3bj3",
+      "prime_id": "0IIDK304BRI2F4Y02Q6DJC3BJ3",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Cats & Dogs: The Revenge Of Kitty Galore",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Cats & Dogs: The Revenge Of Kitty Galore",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0IIDK304BRI2F4Y02Q6DJC3BJ3",
+          "retrieved_at": "2026-12-03T02:26:34+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2010年7月29日",
+        "genres": "儿童 / 喜剧 / 动作片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.38a9f742-7e0e-71b2-1979-548f50fb651f",
+      "year": 2010,
+      "release_date": "2010年7月29日",
+      "official_checked_at": "2026-12-03T02:26:34+00:00",
+      "synopsis_original": "Cats and canines put their rivalries aside to prevent global destruction.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0IIDK304BRI2F4Y02Q6DJC3BJ3",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/15fb729a6763bfe8250e198c02f64f2105d369eabbdcac43efcdec229d7e77b2.jpg",
+        "sha256": "15fb729a6763bfe8250e198c02f64f2105d369eabbdcac43efcdec229d7e77b2",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/1ef8352f292f815d5e8a868f1e37376edaf3c032fb84641d7173f9be206c7112._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:34+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "儿童 / 喜剧 / 动作片"
+    },
+    {
+      "id": "prime:0M59V1D4WK6KRG8BGMPJO2S7CJ",
+      "slug": "prime-0m59v1d4wk6krg8bgmpjo2s7cj",
+      "prime_id": "0M59V1D4WK6KRG8BGMPJO2S7CJ",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "We're Going on a Bear Hunt",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "We're Going on a Bear Hunt",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0M59V1D4WK6KRG8BGMPJO2S7CJ",
+          "retrieved_at": "2026-12-03T02:26:34+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2016年8月1日",
+        "genres": "儿童 / 冒险片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.7614ba3a-5e10-44dc-a108-82972f2f2633",
+      "year": 2016,
+      "release_date": "2016年8月1日",
+      "official_checked_at": "2026-12-03T02:26:34+00:00",
+      "synopsis_original": "Based on the bestselling children’s book by Michael Rosen and Helen Oxenbury, “We’re Going on a Bear Hunt” follows siblings Stan, Katie, Rosie, Max, the baby, and Rufus the dog as they decide to go on an adventure through whirling snowstorms, oozing mud and dark forests in search of bears.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0M59V1D4WK6KRG8BGMPJO2S7CJ",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/a183e5d4f10e46befa988414ff645b026c9014d75086509b3c8f0bb1c234a79e.jpg",
+        "sha256": "a183e5d4f10e46befa988414ff645b026c9014d75086509b3c8f0bb1c234a79e",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/d4b78a7611c1f36da21f13fd07267a2727ba6d4d52c2a3b633740ac3ce3b4e8c._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:35+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 冒险片"
+    },
+    {
+      "id": "prime:0R1ETH5EBE58UENME7UZD3F0LX",
+      "slug": "prime-0r1eth5ebe58uenme7uzd3f0lx",
+      "prime_id": "0R1ETH5EBE58UENME7UZD3F0LX",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Florence the Ambulance and Ross the Race Car - Real City Heroes (RCH)",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Florence the Ambulance and Ross the Race Car - Real City Heroes (RCH)",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0R1ETH5EBE58UENME7UZD3F0LX",
+          "retrieved_at": "2026-12-03T02:26:35+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2016年3月17日",
+        "genres": "儿童"
+      },
+      "official_catalog_id": "amzn1.dv.gti.c8b98ad2-acc4-0ed6-52fc-bfd6b23b97d5",
+      "year": 2016,
+      "release_date": "2016年3月17日",
+      "official_checked_at": "2026-12-03T02:26:35+00:00",
+      "synopsis_original": "In this cartoon you will meet Florence the Ambulance who responds to sick cars and helps them. After a hard day at work she will take you to see her friend Ross compete in a race. During the race Ross the race car looses control and Florence must help him.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0R1ETH5EBE58UENME7UZD3F0LX",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/28a1a9a281fc4e992a2338b84efbdb8d7788c423989022a5644d7c693ec69478.jpg",
+        "sha256": "28a1a9a281fc4e992a2338b84efbdb8d7788c423989022a5644d7c693ec69478",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/826e806ebf0ffbe79ccbab24806da63718f3acd1f6cb353d4477c8152ee9d398._SX1280_FMpng_.png",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:36+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童"
+    },
+    {
+      "id": "prime:0PUNYDA9C28GILWWF5TBB6H34A",
+      "slug": "prime-0punyda9c28gilwwf5tbb6h34a",
+      "prime_id": "0PUNYDA9C28GILWWF5TBB6H34A",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Barbie™ & Her Sisters in A Puppy Chase",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Barbie™ & Her Sisters in A Puppy Chase",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0PUNYDA9C28GILWWF5TBB6H34A",
+          "retrieved_at": "2026-12-03T02:26:36+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2016年10月17日",
+        "genres": "儿童 / 冒险片 / 喜剧"
+      },
+      "official_catalog_id": "amzn1.dv.gti.b4ab120d-ff73-4adb-ee16-d7f2030eec0a",
+      "year": 2016,
+      "release_date": "2016年10月17日",
+      "official_checked_at": "2026-12-03T02:26:36+00:00",
+      "synopsis_original": "Barbie, her sisters and their puppy friends discover everything’s better when you do it together in this splashy, sun-kissed adventure set on an island paradise!",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0PUNYDA9C28GILWWF5TBB6H34A",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/5dcfa2bf787191dd126d8d71c0b4d32cd4bae4183dbd04d0e3ca0b0e172f50ee.jpg",
+        "sha256": "5dcfa2bf787191dd126d8d71c0b4d32cd4bae4183dbd04d0e3ca0b0e172f50ee",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/82dd47e0ae7967f6f49db9e7efb5975bee24db74caf75d919524a889f62f471f._SX1280_FMpng_.png",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:36+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 冒险片 / 喜剧"
+    },
+    {
+      "id": "prime:0RQUV5SFQYCPBKS6VZSLN4AAZT",
+      "slug": "prime-0rquv5sfqycpbks6vzsln4aazt",
+      "prime_id": "0RQUV5SFQYCPBKS6VZSLN4AAZT",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Paddington",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Paddington",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0RQUV5SFQYCPBKS6VZSLN4AAZT",
+          "retrieved_at": "2026-12-03T02:26:37+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2015年1月15日",
+        "genres": "儿童 / 喜剧 / 冒险片 / 奇幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.d4a9f692-5361-64af-c10a-73a3daece629",
+      "year": 2015,
+      "release_date": "2015年1月15日",
+      "official_checked_at": "2026-12-03T02:26:37+00:00",
+      "synopsis_original": "A lost Peruvian bear finds shelter with a kind British family, but a museum taxidermist has designs on his rare hide.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0RQUV5SFQYCPBKS6VZSLN4AAZT",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/09dd57349989c057c25c5e7658a9aa8db9f6be5a1a2c858cef0ae17d407685a5.jpg",
+        "sha256": "09dd57349989c057c25c5e7658a9aa8db9f6be5a1a2c858cef0ae17d407685a5",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/83ba413d21db51e81052616b641d2b599e94188b699193ecdb66010e32f90649._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:37+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 喜剧 / 冒险片 / 奇幻"
+    },
+    {
+      "id": "prime:0QX0P3S8XUE1CR5B5ME00AF85A",
+      "slug": "prime-0qx0p3s8xue1cr5b5me00af85a",
+      "prime_id": "0QX0P3S8XUE1CR5B5ME00AF85A",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "The Secret Garden (1993)",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "The Secret Garden (1993)",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0QX0P3S8XUE1CR5B5ME00AF85A",
+          "retrieved_at": "2026-12-03T02:26:38+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "1993年8月12日",
+        "genres": "儿童 / 奇幻"
+      },
+      "official_catalog_id": "amzn1.dv.gti.c6a9f6ff-5b6b-62dd-b415-698a586ca0fe",
+      "year": 1993,
+      "release_date": "1993年8月12日",
+      "official_checked_at": "2026-12-03T02:26:38+00:00",
+      "synopsis_original": "When her parents are lost in a tragic airship accident, Mary must seek comfort in the strange and forgotten corridors of Misselthwaite Factory. Experience the magical world of \"The Secret Garden\" in this steampunk-inspired production of the classic tale.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0QX0P3S8XUE1CR5B5ME00AF85A",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/1b7e857d768eda0a84687516f94ad7e9bea3aff045ac1657d06d7ffe6c624657.jpg",
+        "sha256": "1b7e857d768eda0a84687516f94ad7e9bea3aff045ac1657d06d7ffe6c624657",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/8998e5f62cb60a175dcbdfcfdfb8fb7272bfaf03c2a9d91e85db891e870a32b4._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:38+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童 / 奇幻"
+    },
+    {
+      "id": "prime:0FZ4OJOJABM5GMS5EU9TTE1KIK",
+      "slug": "prime-0fz4ojojabm5gms5eu9tte1kik",
+      "prime_id": "0FZ4OJOJABM5GMS5EU9TTE1KIK",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Christmas to the Rescue",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Christmas to the Rescue",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0FZ4OJOJABM5GMS5EU9TTE1KIK",
+          "retrieved_at": "2026-12-03T02:26:39+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2026年10月21日",
+        "genres": "剧情片 / 儿童"
+      },
+      "official_catalog_id": "amzn1.dv.gti.0dd9dddc-d2e4-4e6a-b8e3-cd9f0647901c",
+      "year": 2026,
+      "release_date": "2026年10月21日",
+      "official_checked_at": "2026-12-03T02:26:39+00:00",
+      "synopsis_original": "Four foster kids on the run find shelter in a mansion after rescuing a stray dog. When they uncover a robbery plot, they risk everything to stop it-earning a second chance at family and love by Christmas.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0FZ4OJOJABM5GMS5EU9TTE1KIK",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/b1872eb55365f396c81e52d2ea295b923ae345c5a971cbefddd4addb9d5b2f72.jpg",
+        "sha256": "b1872eb55365f396c81e52d2ea295b923ae345c5a971cbefddd4addb9d5b2f72",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/1c055c367d27536ee01f415281d2fddf0aa60edea7f44958650564f643c7083c._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:39+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "剧情片 / 儿童"
+    },
+    {
+      "id": "prime:0KS12Z5Q5MGFYBXUW7Z5BA60ZL",
+      "slug": "prime-0ks12z5q5mgfybxuw7z5ba60zl",
+      "prime_id": "0KS12Z5Q5MGFYBXUW7Z5BA60ZL",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Pinkfong! Baby Shark's Sneaky Adventures",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Pinkfong! Baby Shark's Sneaky Adventures",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0KS12Z5Q5MGFYBXUW7Z5BA60ZL",
+          "retrieved_at": "2026-12-03T02:26:39+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2025年2月27日",
+        "genres": "儿童"
+      },
+      "official_catalog_id": "amzn1.dv.gti.5ef9ca06-1e76-402d-a7a5-0ca3b22eb081",
+      "year": 2025,
+      "release_date": "2025年2月27日",
+      "official_checked_at": "2026-12-03T02:26:39+00:00",
+      "synopsis_original": "Help Baby Shark eat snacks and play dress up without getting caught by Mommy Shark!",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0KS12Z5Q5MGFYBXUW7Z5BA60ZL",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/01faf3fa76c97835d4afe069322fe10fd37815b7d0b2070a005a25add1f74e32.jpg",
+        "sha256": "01faf3fa76c97835d4afe069322fe10fd37815b7d0b2070a005a25add1f74e32",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/8be60e52ed062e3d81202918c9821a01d0dfb58b7f66b8bf6b24a2a0b7b4b2cd._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:40+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "儿童"
+    },
+    {
+      "id": "prime:0LASAR3ATJ0Z6J8IQO3VRZERW4",
+      "slug": "prime-0lasar3atj0z6j8iqo3vrzerw4",
+      "prime_id": "0LASAR3ATJ0Z6J8IQO3VRZERW4",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Paw Patrol - Holiday Fireplace",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Paw Patrol - Holiday Fireplace",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0LASAR3ATJ0Z6J8IQO3VRZERW4",
+          "retrieved_at": "2026-12-03T02:26:40+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2024年12月31日",
+        "genres": "特殊兴趣 / 儿童"
+      },
+      "official_catalog_id": "amzn1.dv.gti.67c6ab86-4371-4565-b1a4-ddf5fb7883b4",
+      "year": 2025,
+      "release_date": "2024年12月31日",
+      "official_checked_at": "2026-12-03T02:26:40+00:00",
+      "synopsis_original": "Celebrate the holiday season with the PAW Patrol Holiday Fireplace. Snuggle up with the pups for a long winter's nap!",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0LASAR3ATJ0Z6J8IQO3VRZERW4",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/c28bc595636cf86241d18fdda0b2ab6859d0d244906502061258f230b35af2c3.jpg",
+        "sha256": "c28bc595636cf86241d18fdda0b2ab6859d0d244906502061258f230b35af2c3",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/4477826c544a0cf61246788e1b761338fdd680bd86e033892e51a57b1a1089c8._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:41+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "特殊兴趣 / 儿童"
+    },
+    {
+      "id": "prime:0LPJIPC5SWGD5L8A0S4J3A5LVK",
+      "slug": "prime-0lpjipc5swgd5l8a0s4j3a5lvk",
+      "prime_id": "0LPJIPC5SWGD5L8A0S4J3A5LVK",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Miss Willoughby and the Haunted Bookshop",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Miss Willoughby and the Haunted Bookshop",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0LPJIPC5SWGD5L8A0S4J3A5LVK",
+          "retrieved_at": "2026-12-03T02:26:43+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2022年2月7日",
+        "genres": "悬疑 / 剧情片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.6eb31b36-2459-4ac6-8666-177019376400",
+      "year": 2022,
+      "release_date": "2022年2月7日",
+      "official_checked_at": "2026-12-03T02:26:43+00:00",
+      "synopsis_original": "A professor is asked to investigate a series of hauntings.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0LPJIPC5SWGD5L8A0S4J3A5LVK",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/f4bb443e959ebb209af5bb123914e3439d6bb0a045d64394f728d6228fa5e962.jpg",
+        "sha256": "f4bb443e959ebb209af5bb123914e3439d6bb0a045d64394f728d6228fa5e962",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/52cfac6805915c49c763643d44dd703955c9181a3b9eba525a801e12ab40aa11._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:43+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "悬疑 / 剧情片"
+    },
+    {
+      "id": "prime:0LTUVKFI7HWWB832425AO35GII",
+      "slug": "prime-0ltuvkfi7hwwb832425ao35gii",
+      "prime_id": "0LTUVKFI7HWWB832425AO35GII",
+      "kind": "movie",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Mary Higgins Clark's: We'll Meet Again",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Mary Higgins Clark's: We'll Meet Again",
+      "seasons": [],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0LTUVKFI7HWWB832425AO35GII",
+          "retrieved_at": "2026-12-03T02:26:43+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {
+        "release_date": "2002年11月16日",
+        "genres": "悬疑 / 剧情片"
+      },
+      "official_catalog_id": "amzn1.dv.gti.70b97613-16e6-9cfd-d6f2-5792fe9005da",
+      "year": 2002,
+      "release_date": "2002年11月16日",
+      "official_checked_at": "2026-12-03T02:26:43+00:00",
+      "synopsis_original": "Socialite Molly is released from prison after serving a 6-year sentence for the murder of her husband and sets out to prove her innocence with the help of Fran, an investigative reporter who uncovers a conspiracy of silence and a shocking secret that could cost them their lives.",
+      "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0LTUVKFI7HWWB832425AO35GII",
+      "synopsis_status": "translation_pending",
+      "poster": {
+        "path": "images/687ecad1e756a6e3b6eebeed2d49de07359a7e1f0635661664b295a0bf063e4f.jpg",
+        "sha256": "687ecad1e756a6e3b6eebeed2d49de07359a7e1f0635661664b295a0bf063e4f",
+        "width": 1280,
+        "height": 720,
+        "scope": "series",
+        "season_number": null,
+        "source_url": "https://m.media-amazon.com/images/S/pv-target-images/fbe500a75b00ff47865557a91a411d5c10c6703aea66e2c3f361a7def1e39ef6._SX1280_FMjpg_.jpg",
+        "source_type": "prime_official",
+        "provenance": "public_source_download",
+        "retrieved_at": "2026-12-03T02:26:44+00:00"
+      },
+      "poster_scope": "series",
+      "poster_status": "ok",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "genres": "悬疑 / 剧情片"
     }
   ]
 }
