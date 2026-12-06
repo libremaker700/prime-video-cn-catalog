@@ -1,7 +1,7 @@
 {
   "schema": "prime-video-cn-catalog/1",
-  "generated_at": "2026-12-05T12:19:17+00:00",
-  "item_count": 286,
+  "generated_at": "2026-12-06T12:00:15+00:00",
+  "item_count": 290,
   "items": [
     {
       "id": "seed:the-tomorrow-war",
@@ -225,7 +225,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/a008b073c68fc474ed6397e84cb4436c5e26d3bfdbcc6fcc16e122c37351c944._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-28T04:24:36+00:00"
+            "retrieved_at": "2026-12-06T11:59:09+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -235,7 +235,7 @@
           "official_link": "/-/zh/detail/0MONG4YRJDK54UB3LA01OHV79J",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.7f2c3f38-4c78-4e29-85bb-a6429c765787",
-          "official_checked_at": "2026-11-28T04:24:36+00:00",
+          "official_checked_at": "2026-12-06T11:59:08+00:00",
           "sources": [
             {
               "type": "prime_official",
@@ -248,9 +248,15 @@
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0T5B40FFNP4AOZZZNTIKQC5R57",
               "retrieved_at": "2026-11-28T04:24:36+00:00"
+            },
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0MONG4YRJDK54UB3LA01OHV79J",
+              "retrieved_at": "2026-12-06T11:59:08+00:00"
             }
           ],
-          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0T5B40FFNP4AOZZZNTIKQC5R57"
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0MONG4YRJDK54UB3LA01OHV79J"
         },
         {
           "season": 2,
@@ -270,7 +276,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/05cec8751adbbbc65ce85bb3e392f018b86a0251393d41317661551838cc543f._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:13:35+00:00"
+            "retrieved_at": "2026-12-06T11:59:10+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -280,7 +286,7 @@
           "official_link": "/-/zh/detail/0JHKZ86AELW5VHC5HOTY0JBD4N",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.492ec1e9-23a5-44e7-90bb-099a27486a37",
-          "official_checked_at": "2026-12-05T12:13:35+00:00",
+          "official_checked_at": "2026-12-06T11:59:10+00:00",
           "sources": [
             {
               "type": "prime_official",
@@ -292,7 +298,7 @@
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0JHKZ86AELW5VHC5HOTY0JBD4N",
-              "retrieved_at": "2026-12-05T12:13:35+00:00"
+              "retrieved_at": "2026-12-06T11:59:10+00:00"
             }
           ],
           "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0JHKZ86AELW5VHC5HOTY0JBD4N"
@@ -315,7 +321,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3f45cfea260e9fd092200a204f7694477381851324d915bcfc24fd4311a31b19._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:13:36+00:00"
+            "retrieved_at": "2026-12-06T11:59:10+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -325,13 +331,13 @@
           "official_link": "/-/zh/detail/0KLHD5C1JIVZCJZ1D4O1Z5ZCMQ",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.5be74f58-3c14-49a1-b88b-57d7abfacbb2",
-          "official_checked_at": "2026-12-05T12:13:36+00:00",
+          "official_checked_at": "2026-12-06T11:59:10+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0KLHD5C1JIVZCJZ1D4O1Z5ZCMQ",
-              "retrieved_at": "2026-12-05T12:13:36+00:00"
+              "retrieved_at": "2026-12-06T11:59:10+00:00"
             }
           ],
           "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0KLHD5C1JIVZCJZ1D4O1Z5ZCMQ"
@@ -354,7 +360,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/b4c9871a6cff1c602d83407abe62ebb55b4b8eba22550f6e1b78e9a8fa28585a._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:13:37+00:00"
+            "retrieved_at": "2026-12-06T11:59:11+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -364,13 +370,13 @@
           "official_link": "/-/zh/detail/0SSV1CIYHPUKDFUE5JOYRDKF06",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.e67eea20-f7d4-4afd-ba33-5411f3c821f6",
-          "official_checked_at": "2026-12-05T12:13:37+00:00",
+          "official_checked_at": "2026-12-06T11:59:11+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0SSV1CIYHPUKDFUE5JOYRDKF06",
-              "retrieved_at": "2026-12-05T12:13:37+00:00"
+              "retrieved_at": "2026-12-06T11:59:11+00:00"
             }
           ],
           "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0SSV1CIYHPUKDFUE5JOYRDKF06"
@@ -393,7 +399,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/16c0d8888030052efaf91648ffe43256baaca34fa495834e8f70dcfaa2e8bb94._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-11-28T04:24:34+00:00"
+            "retrieved_at": "2026-12-06T11:59:08+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -403,16 +409,22 @@
           "official_link": "/-/zh/detail/0TVW8KE0C8JORKBOVKEAZJ328X",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.f8cf69cc-fa99-480c-8970-456bf05bad21",
-          "official_checked_at": "2026-11-28T04:24:34+00:00",
+          "official_checked_at": "2026-12-06T11:59:07+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0N9BB22P2FZ8UD2BBLNX07RP22",
               "retrieved_at": "2026-11-28T04:24:34+00:00"
+            },
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0TVW8KE0C8JORKBOVKEAZJ328X",
+              "retrieved_at": "2026-12-06T11:59:07+00:00"
             }
           ],
-          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0N9BB22P2FZ8UD2BBLNX07RP22"
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0TVW8KE0C8JORKBOVKEAZJ328X"
         }
       ],
       "sources": [
@@ -450,13 +462,13 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0KLHD5C1JIVZCJZ1D4O1Z5ZCMQ",
-          "retrieved_at": "2026-12-05T12:13:36+00:00"
+          "retrieved_at": "2026-12-06T11:59:10+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0SSV1CIYHPUKDFUE5JOYRDKF06",
-          "retrieved_at": "2026-12-05T12:13:37+00:00"
+          "retrieved_at": "2026-12-06T11:59:11+00:00"
         },
         {
           "type": "prime_official",
@@ -468,17 +480,29 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0JHKZ86AELW5VHC5HOTY0JBD4N",
-          "retrieved_at": "2026-12-05T12:13:35+00:00"
+          "retrieved_at": "2026-12-06T11:59:10+00:00"
+        },
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0TVW8KE0C8JORKBOVKEAZJ328X",
+          "retrieved_at": "2026-12-06T11:59:07+00:00"
+        },
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0MONG4YRJDK54UB3LA01OHV79J",
+          "retrieved_at": "2026-12-06T11:59:08+00:00"
         }
       ],
-      "updated_at": "2026-12-05T12:13:37+00:00",
+      "updated_at": "2026-12-06T11:59:11+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "year": 2019,
       "poster_note": "未取得合格16:9横屏图（TMDB未配置或维基图多为竖版海报，按规则拒绝拉伸补位）",
-      "metadata_attempted_at": "2026-12-05T12:13:37+00:00",
-      "refresh_status": "partial",
+      "metadata_attempted_at": "2026-12-06T11:59:11+00:00",
+      "refresh_status": "checked",
       "prime_series_id": "amzn1.dv.gti.7f2c3f38-4c78-4e29-85bb-a6429c765787",
-      "metadata_checked_at": "2026-12-05T12:13:37+00:00"
+      "metadata_checked_at": "2026-12-06T11:59:11+00:00"
     },
     {
       "id": "prime:B0H8N9812R",
@@ -2699,7 +2723,7 @@
       ],
       "updated_at": "2026-10-30T00:53:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:33+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:35+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:53:01+00:00"
     },
@@ -2909,7 +2933,7 @@
       ],
       "updated_at": "2026-10-30T00:53:07+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:19:01+00:00",
+      "metadata_attempted_at": "2026-12-06T12:00:01+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.6159cf4c-78ee-4efd-80e7-f6e055bfeebd",
       "metadata_checked_at": "2026-10-30T00:53:07+00:00"
@@ -4642,7 +4666,7 @@
       ],
       "updated_at": "2026-11-14T04:05:43+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:21+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:23+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.674c80d4-49b4-4707-bf8d-b017e9ea90e6",
       "metadata_checked_at": "2026-11-14T04:05:43+00:00"
@@ -6270,7 +6294,7 @@
       ],
       "updated_at": "2026-10-30T00:39:02+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:31+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:32+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-10-30T00:39:02+00:00"
     },
@@ -6638,7 +6662,7 @@
       ],
       "updated_at": "2026-11-28T04:13:04+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:02:09+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:06+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.bd825990-3f52-4c4e-b175-d435ae011266",
       "metadata_checked_at": "2026-11-28T04:13:04+00:00"
@@ -7621,7 +7645,7 @@
       ],
       "updated_at": "2026-11-13T04:11:01+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:15+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:17+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.da5ce776-2d19-4228-bc36-88581e0bf429",
       "metadata_checked_at": "2026-11-13T04:11:01+00:00"
@@ -8180,7 +8204,7 @@
       ],
       "updated_at": "2026-11-21T04:09:03+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:08+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:13+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-21T04:09:03+00:00",
       "synopsis_status": "ok",
@@ -8757,7 +8781,7 @@
       "updated_at": "2026-11-13T04:13:09+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "name_checked_at": "2026-10-29T15:52:36+00:00",
-      "metadata_attempted_at": "2026-12-05T12:18:15+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:18+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-13T04:13:09+00:00"
     },
@@ -9841,13 +9865,13 @@
           "official_title_zh": "Clifford the Big Red Dog - Season 2",
           "year": 2020,
           "release_date": "2020年5月21日",
-          "official_checked_at": "2026-12-05T12:19:03+00:00",
+          "official_checked_at": "2026-12-06T12:00:03+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-              "retrieved_at": "2026-12-05T12:19:03+00:00"
+              "retrieved_at": "2026-12-06T12:00:03+00:00"
             }
           ],
           "synopsis_original": "Emily Elizabeth, Clifford, and all of Birdwell Island continue the adventures as they build the island’s first mini golf course, hang ten on some gnarly waves, and meet the cutest new puppy pal - Hudson! From gathering clues disguised as special agents to singing a sea shanty with the elusive Babette, the friends learn patience, teamwork, and that practice makes perfect when trying something new.",
@@ -9863,7 +9887,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3c55573cf7c0bc84b4afe91e51c232d7cf04660da282cf439ba76eb7279d80c4._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:19:03+00:00"
+            "retrieved_at": "2026-12-06T12:00:03+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9887,7 +9911,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/5aed5adaa44c9a54960c1f47374d0ab5175762ce491559a6a0a569b476cb86fc._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:19:04+00:00"
+            "retrieved_at": "2026-12-06T12:00:03+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -9897,13 +9921,13 @@
           "official_link": "/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
           "identity_source": "app_official_selector_snapshot",
           "official_catalog_id": "amzn1.dv.gti.1ebadd0a-6010-1c15-36f8-990b685f4921",
-          "official_checked_at": "2026-12-05T12:19:04+00:00",
+          "official_checked_at": "2026-12-06T12:00:03+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-              "retrieved_at": "2026-12-05T12:19:04+00:00"
+              "retrieved_at": "2026-12-06T12:00:03+00:00"
             }
           ],
           "synopsis_original": "Come along with Emily Elizabeth, Clifford, and their friends as they spend a day at the Birdwell Fun Fair, become hard hitting reporters, and build a cool clubhouse! From throwing a welcome party for a new islander to turning the sounds of a thunderstorm into a new song, the friends learn that they can always look to each other when they feel scared and the importance of enjoying today.",
@@ -9921,27 +9945,27 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0GZ3QJUCJ4NQH7LN4473BVF6E9",
-          "retrieved_at": "2026-12-05T12:19:04+00:00"
+          "retrieved_at": "2026-12-06T12:00:03+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0RUQ85ACX38H2CYGZWPEJ5J9Q2",
-          "retrieved_at": "2026-12-05T12:19:02+00:00"
+          "retrieved_at": "2026-12-06T12:00:02+00:00"
         },
         {
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0TK5BQA4A3PR2279WGFHTQNX7G",
-          "retrieved_at": "2026-12-05T12:19:03+00:00"
+          "retrieved_at": "2026-12-06T12:00:03+00:00"
         }
       ],
-      "updated_at": "2026-12-05T12:19:06+00:00",
+      "updated_at": "2026-12-06T12:00:04+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:19:06+00:00",
+      "metadata_attempted_at": "2026-12-06T12:00:04+00:00",
       "refresh_status": "partial",
       "prime_series_id": "amzn1.dv.gti.d67af1e5-6bf7-4c6b-bad5-1acd26bb28fa",
-      "metadata_checked_at": "2026-12-05T12:19:06+00:00",
+      "metadata_checked_at": "2026-12-06T12:00:04+00:00",
       "official_unmapped_seasons": [
         {
           "season": 1,
@@ -13527,7 +13551,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2002年6月20日",
       "genres": "动作片",
-      "metadata_attempted_at": "2026-12-05T12:18:31+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:32+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.4b0c9f3d-c948-408f-939e-4dcebd661bea",
       "year": 2002,
@@ -15494,7 +15518,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2023年2月28日",
       "genres": "剧情片 / 运动",
-      "metadata_attempted_at": "2026-12-05T12:18:09+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:14+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.b2ac0356-dbd2-4d0b-9840-4d627e72d8bc",
       "year": 2023,
@@ -16270,7 +16294,7 @@
       ],
       "updated_at": "2026-11-06T04:20:25+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
-      "metadata_attempted_at": "2026-12-05T12:18:29+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:30+00:00",
       "refresh_status": "failed",
       "prime_series_id": "amzn1.dv.gti.c1ed569e-ac5b-41fd-8e81-bb521ecdd9ec",
       "metadata_checked_at": "2026-11-06T04:20:25+00:00"
@@ -16461,7 +16485,7 @@
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "release_date": "2025年10月8日",
       "genres": "剧情片 / 悬疑",
-      "metadata_attempted_at": "2026-12-05T12:18:09+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:14+00:00",
       "refresh_status": "failed",
       "official_catalog_id": "amzn1.dv.gti.cf680bd3-9747-48d3-bf82-935b585e3b69",
       "year": 2025,
@@ -18828,7 +18852,7 @@
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "喜剧 / 剧情片 / 爱情",
-      "metadata_attempted_at": "2026-12-05T12:18:06+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:11+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-26T04:20:54+00:00",
       "updated_at": "2026-11-26T04:20:54+00:00"
@@ -23482,13 +23506,13 @@
           "official_title_zh": "Tulsa King - Saison 1",
           "year": 2022,
           "release_date": "2022年11月12日",
-          "official_checked_at": "2026-12-05T12:18:07+00:00",
+          "official_checked_at": "2026-12-06T11:59:12+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0M4YZTE8INA4XCX02CXN5OXQ3Q",
-              "retrieved_at": "2026-12-05T12:18:07+00:00"
+              "retrieved_at": "2026-12-06T11:59:12+00:00"
             }
           ],
           "synopsis_original": "Fraîchement libéré de prison après une peine de 25 ans, l'ex-parrain de la mafia new-yorkaise Dwight Manfredi, dit \"Le Général\", se fait virer sans cérémonie par un baron du crime; exilé à Tulsa, en Oklahoma, il décide de constituer sa propre équipe.",
@@ -23503,7 +23527,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/d7ea1af219f6f2ba0dd21a587eab09ff454d2725ba4d482b016d032ca33f99af._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:18:07+00:00"
+            "retrieved_at": "2026-12-06T11:59:12+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok"
@@ -23644,7 +23668,7 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0M4YZTE8INA4XCX02CXN5OXQ3Q",
-          "retrieved_at": "2026-12-05T12:18:07+00:00"
+          "retrieved_at": "2026-12-06T11:59:12+00:00"
         }
       ],
       "original_title": null,
@@ -23652,10 +23676,10 @@
       "details": {},
       "prime_series_id": "amzn1.dv.gti.4030ff7c-8fb8-4071-a813-d61c6c53eac2",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "metadata_attempted_at": "2026-12-05T12:18:07+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:12+00:00",
       "refresh_status": "partial",
-      "metadata_checked_at": "2026-12-05T12:18:07+00:00",
-      "updated_at": "2026-12-05T12:18:07+00:00"
+      "metadata_checked_at": "2026-12-06T11:59:12+00:00",
+      "updated_at": "2026-12-06T11:59:12+00:00"
     },
     {
       "id": "prime:0TM8WEWHXQGB1JRQUK5OQBOEN6",
@@ -25319,7 +25343,7 @@
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "喜剧 / 爱情 / 艺术、娱乐和文化",
-      "metadata_attempted_at": "2026-12-05T12:01:49+00:00",
+      "metadata_attempted_at": "2026-12-06T11:59:03+00:00",
       "refresh_status": "failed",
       "metadata_checked_at": "2026-11-28T04:12:30+00:00",
       "updated_at": "2026-11-28T04:12:30+00:00"
@@ -26905,19 +26929,19 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0PSQZFAAEEHJWNCMP787GHHEZT",
-          "retrieved_at": "2026-12-04T04:24:17+00:00"
+          "retrieved_at": "2026-12-06T11:59:03+00:00"
         }
       ],
       "original_title": null,
       "aliases_zh": [],
       "details": {
         "release_date": "2019年5月2日",
-        "genres": "儿童 / 喜剧 / 冒险片"
+        "genres": "儿童 / 喜剧 / 冒险片 / 艺术、娱乐和文化"
       },
       "official_catalog_id": "amzn1.dv.gti.b3c4f292-015a-4bf8-a94f-5c21bb40c729",
       "year": 2019,
       "release_date": "2019年5月2日",
-      "official_checked_at": "2026-12-04T04:24:17+00:00",
+      "official_checked_at": "2026-12-06T11:59:03+00:00",
       "synopsis_original": "An adventure in which the free-spirited UglyDolls confront what it means to be different, struggle with a desire to be loved, and ultimately discover who you truly are is what matters most.",
       "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0PSQZFAAEEHJWNCMP787GHHEZT",
       "synopsis_status": "translation_pending",
@@ -26931,14 +26955,16 @@
         "source_url": "https://m.media-amazon.com/images/S/pv-target-images/aa5f939e1253d1b069619857a7d89e38fef6fc76fa77eece8308ae5ab15c96b5._SX1280_FMjpg_.jpg",
         "source_type": "prime_official",
         "provenance": "public_source_download",
-        "retrieved_at": "2026-12-04T04:24:17+00:00"
+        "retrieved_at": "2026-12-06T11:59:03+00:00"
       },
       "poster_scope": "series",
       "poster_status": "ok",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
       "genres": "儿童 / 喜剧 / 冒险片",
-      "metadata_attempted_at": "2026-12-05T12:01:46+00:00",
-      "refresh_status": "failed"
+      "metadata_attempted_at": "2026-12-06T11:59:03+00:00",
+      "refresh_status": "checked",
+      "metadata_checked_at": "2026-12-06T11:59:03+00:00",
+      "updated_at": "2026-12-06T11:59:03+00:00"
     },
     {
       "id": "prime:0GSS46PYTK2R4K477OLQDWIHAU",
@@ -26959,13 +26985,13 @@
           "official_title_zh": "Satisfaction - Season 1",
           "year": 2007,
           "release_date": "2007年12月4日",
-          "official_checked_at": "2026-12-05T12:19:17+00:00",
+          "official_checked_at": "2026-12-06T11:59:01+00:00",
           "sources": [
             {
               "type": "prime_official",
               "name": "Prime Video public page",
               "url": "https://www.primevideo.com/-/zh/detail/0GSS46PYTK2R4K477OLQDWIHAU",
-              "retrieved_at": "2026-12-05T12:19:17+00:00"
+              "retrieved_at": "2026-12-06T11:59:01+00:00"
             }
           ],
           "synopsis_original": "Follow the lives of six women set in and around an up-market establishment and examine the desire for human intimacy common to us all.",
@@ -26981,7 +27007,7 @@
             "source_url": "https://m.media-amazon.com/images/S/pv-target-images/adb533dd31ee686dc67f3fccfd4379dbac473b4f21e400febf8353465ef117af._SX1280_FMjpg_.jpg",
             "source_type": "prime_official",
             "provenance": "public_source_download",
-            "retrieved_at": "2026-12-05T12:19:17+00:00"
+            "retrieved_at": "2026-12-06T11:59:01+00:00"
           },
           "poster_scope": "season",
           "poster_status": "ok",
@@ -27001,7 +27027,36 @@
           "official_catalog_id": "amzn1.dv.gti.530c7094-c76a-4870-b36e-932359254ed3",
           "official_link": "/-/zh/detail/0K2LYFKQ5J65T5OITK5NUMC15F",
           "id": "prime:0GSS46PYTK2R4K477OLQDWIHAU:s3",
-          "synopsis_status": "missing"
+          "synopsis_status": "translation_pending",
+          "official_id": "0K2LYFKQ5J65T5OITK5NUMC15F",
+          "official_title_zh": "Satisfaction - Season 3",
+          "year": 2009,
+          "release_date": "2009年12月7日",
+          "official_checked_at": "2026-12-06T11:59:02+00:00",
+          "sources": [
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0K2LYFKQ5J65T5OITK5NUMC15F",
+              "retrieved_at": "2026-12-06T11:59:02+00:00"
+            }
+          ],
+          "synopsis_original": "The return of Kestie Morassi, Madeleine West, Alison Whyte and Dustin Clare who are joined by Renai Caruso and Camille Keenan as two new working girls. 232 has never been busier.",
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0K2LYFKQ5J65T5OITK5NUMC15F",
+          "poster": {
+            "path": "images/709e307ab576b84dc551ddbd72243407c052a9f518898117584bc87990df81a7.jpg",
+            "sha256": "709e307ab576b84dc551ddbd72243407c052a9f518898117584bc87990df81a7",
+            "width": 1280,
+            "height": 720,
+            "scope": "season",
+            "season_number": 3,
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/a406be2bce05e4d82b794431e85dc2d3b698713993f17ea01140be31febab932._SX1280_FMjpg_.jpg",
+            "source_type": "prime_official",
+            "provenance": "public_source_download",
+            "retrieved_at": "2026-12-06T11:59:02+00:00"
+          },
+          "poster_scope": "season",
+          "poster_status": "ok"
         }
       ],
       "sources": [
@@ -27009,13 +27064,466 @@
           "type": "prime_official",
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0GSS46PYTK2R4K477OLQDWIHAU",
-          "retrieved_at": "2026-12-05T12:19:17+00:00"
+          "retrieved_at": "2026-12-06T11:59:01+00:00"
+        },
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0K2LYFKQ5J65T5OITK5NUMC15F",
+          "retrieved_at": "2026-12-06T11:59:02+00:00"
         }
       ],
       "original_title": null,
       "aliases_zh": [],
       "details": {},
       "prime_series_id": "amzn1.dv.gti.1bc365c5-1258-4349-8a33-877016427c16",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "metadata_attempted_at": "2026-12-06T11:59:02+00:00",
+      "refresh_status": "partial",
+      "metadata_checked_at": "2026-12-06T11:59:02+00:00",
+      "updated_at": "2026-12-06T11:59:02+00:00"
+    },
+    {
+      "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR",
+      "slug": "prime-0t5v7a8bmuuo5zzg1dt4bl70br",
+      "prime_id": "0T5V7A8BMUUO5ZZG1DT4BL70BR",
+      "kind": "tv",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "五人长老会",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Panchayat - Season 5",
+      "seasons": [
+        {
+          "season": 1,
+          "official_compact_id": "0KAFPP1MAADAFUOA6I2WR5D4TM",
+          "official_catalog_id": "amzn1.dv.gti.56b88851-43dd-4931-8d01-bf8a83814aaa",
+          "official_link": "/-/zh/detail/0KAFPP1MAADAFUOA6I2WR5D4TM",
+          "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR:s1",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 2,
+          "official_compact_id": "0NLN7HPTV0V9125UVB41HCIUNF",
+          "official_catalog_id": "amzn1.dv.gti.8ea73f60-57e2-4216-b240-bcd9e004ebab",
+          "official_link": "/-/zh/detail/0NLN7HPTV0V9125UVB41HCIUNF",
+          "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR:s2",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 3,
+          "official_compact_id": "0IKIUUPNDAEFPGV40BBYEBBVEH",
+          "official_catalog_id": "amzn1.dv.gti.39abe089-6f94-42e2-91af-c3758c4f36b9",
+          "official_link": "/-/zh/detail/0IKIUUPNDAEFPGV40BBYEBBVEH",
+          "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR:s3",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 4,
+          "official_compact_id": "0S889MF6A5RLBABFIURRMZ51MJ",
+          "official_catalog_id": "amzn1.dv.gti.dcd0a314-4439-4762-aea1-fd2bbc3c227b",
+          "official_link": "/-/zh/detail/0S889MF6A5RLBABFIURRMZ51MJ",
+          "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR:s4",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 5,
+          "official_compact_id": "0T5V7A8BMUUO5ZZG1DT4BL70BR",
+          "official_catalog_id": "amzn1.dv.gti.ec98f664-6033-46e5-bcc6-44c2e61ebe67",
+          "official_link": "/-/zh/detail/0T5V7A8BMUUO5ZZG1DT4BL70BR",
+          "official_id": "0T5V7A8BMUUO5ZZG1DT4BL70BR",
+          "official_title_zh": "Panchayat - Season 5",
+          "year": 2026,
+          "release_date": "2026年12月2日",
+          "official_checked_at": "2026-12-06T12:00:08+00:00",
+          "sources": [
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0T5V7A8BMUUO5ZZG1DT4BL70BR",
+              "retrieved_at": "2026-12-06T12:00:08+00:00"
+            }
+          ],
+          "synopsis_original": "Facing a hostile work environment under the new leadership, Abhishek prepares to move on with his MBA plans, but first he must tie up loose ends in Phulera.",
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0T5V7A8BMUUO5ZZG1DT4BL70BR",
+          "synopsis_status": "translation_pending",
+          "poster": {
+            "path": "images/9ddb7a46275f350e22af02f9dfb5555981a7cfbc6011a5e3d17b0ba45af181e9.jpg",
+            "sha256": "9ddb7a46275f350e22af02f9dfb5555981a7cfbc6011a5e3d17b0ba45af181e9",
+            "width": 1280,
+            "height": 720,
+            "scope": "season",
+            "season_number": 5,
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/3f3578889ac36c3b0c8d546327b870b096db7666ea92f04020f1151054c542c2._SX1280_FMjpg_.jpg",
+            "source_type": "prime_official",
+            "provenance": "public_source_download",
+            "retrieved_at": "2026-12-06T12:00:09+00:00"
+          },
+          "poster_scope": "season",
+          "poster_status": "ok",
+          "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR:s5"
+        }
+      ],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0T5V7A8BMUUO5ZZG1DT4BL70BR",
+          "retrieved_at": "2026-12-06T12:00:08+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {},
+      "prime_series_id": "amzn1.dv.gti.56b88851-43dd-4931-8d01-bf8a83814aaa",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront"
+    },
+    {
+      "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+      "slug": "prime-0q7fzbesmit6lkju9ptpbj6tgg",
+      "prime_id": "0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+      "kind": "tv",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "绿箭侠",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "绿箭侠: 第 1 季",
+      "seasons": [
+        {
+          "season": 1,
+          "official_compact_id": "0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+          "official_catalog_id": "amzn1.dv.gti.baa9f6be-1be3-5386-a3e1-36a536a3a9a0",
+          "official_link": "/-/zh/detail/0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+          "official_id": "0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+          "official_title_zh": "绿箭侠: 第 1 季",
+          "year": 2012,
+          "release_date": "2012年10月9日",
+          "official_checked_at": "2026-12-06T12:00:09+00:00",
+          "sources": [
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+              "retrieved_at": "2026-12-06T12:00:09+00:00"
+            }
+          ],
+          "synopsis_zh": "为守护这座城市免受犯罪与腐败侵蚀，义警英雄奥利弗·奎恩（又名“绿箭侠”）凭借精湛的格斗技巧与神射之术，正面迎战丧钟、拉斯·阿勒古尔及刺客联盟等致命强敌，成为人群遭遇危难时的希望之光。",
+          "synopsis_status": "ok",
+          "synopsis_source_type": "prime_official",
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+          "poster": {
+            "path": "images/f3a3d8bde8941d2e9d86497cae0a12e8dfaefec36b5956c33a50ac5358dab540.jpg",
+            "sha256": "f3a3d8bde8941d2e9d86497cae0a12e8dfaefec36b5956c33a50ac5358dab540",
+            "width": 1280,
+            "height": 720,
+            "scope": "season",
+            "season_number": 1,
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/8b39d36ced16f4391ce923677ee9914ab5e78d7d295576ea2781cbc0acf32df2._SX1280_FMjpg_.jpg",
+            "source_type": "prime_official",
+            "provenance": "public_source_download",
+            "retrieved_at": "2026-12-06T12:00:10+00:00"
+          },
+          "poster_scope": "season",
+          "poster_status": "ok",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s1"
+        },
+        {
+          "season": 2,
+          "official_compact_id": "0SGFKY2EWILFSJ41RLPON43710",
+          "official_catalog_id": "amzn1.dv.gti.e0a9f6c3-479d-f9f5-192c-218b391c4654",
+          "official_link": "/-/zh/detail/0SGFKY2EWILFSJ41RLPON43710",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s2",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 3,
+          "official_compact_id": "0PYX2Q4MIGGVZBOSZJ85SWHMWL",
+          "official_catalog_id": "amzn1.dv.gti.b6a9f6c5-f445-cd08-4315-5f693056ee35",
+          "official_link": "/-/zh/detail/0PYX2Q4MIGGVZBOSZJ85SWHMWL",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s3",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 4,
+          "official_compact_id": "0PHV9JIMLR41Q7ORTM23405128",
+          "official_catalog_id": "amzn1.dv.gti.aea9f6cd-dff5-14cb-9ba4-d4255fc1d4a0",
+          "official_link": "/-/zh/detail/0PHV9JIMLR41Q7ORTM23405128",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s4",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 5,
+          "official_compact_id": "0HX2UB4G9XAAPDV8T0QC5DI55U",
+          "official_catalog_id": "amzn1.dv.gti.2eabcad4-bfbf-2de6-fc5e-70ab7b3a8ba2",
+          "official_link": "/-/zh/detail/0HX2UB4G9XAAPDV8T0QC5DI55U",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s5",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 6,
+          "official_compact_id": "0L8GN09BNWNW7T34ONHBDEY19M",
+          "official_catalog_id": "amzn1.dv.gti.66af8977-2380-6549-2391-da9b72884cea",
+          "official_link": "/-/zh/detail/0L8GN09BNWNW7T34ONHBDEY19M",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s6",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 7,
+          "official_compact_id": "0KIX19H5X5NZ61JJGOVCSNIPSF",
+          "official_catalog_id": "amzn1.dv.gti.5ab33f51-5f0b-afcf-cb88-c202756b3a0f",
+          "official_link": "/-/zh/detail/0KIX19H5X5NZ61JJGOVCSNIPSF",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s7",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 8,
+          "official_compact_id": "0RIFUAYUMDPIO7NP9NFTG2DV9W",
+          "official_catalog_id": "amzn1.dv.gti.d0b6ea05-0af5-5d08-7d20-8c17e9fcf194",
+          "official_link": "/-/zh/detail/0RIFUAYUMDPIO7NP9NFTG2DV9W",
+          "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG:s8",
+          "synopsis_status": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0Q7FZBESMIT6LKJU9PTPBJ6TGG",
+          "retrieved_at": "2026-12-06T12:00:09+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {},
+      "prime_series_id": "amzn1.dv.gti.baa9f6be-1be3-5386-a3e1-36a536a3a9a0",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront"
+    },
+    {
+      "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX",
+      "slug": "prime-0spuflt5mvnfy1e3i8hbequwmx",
+      "prime_id": "0SPUFLT5MVNFY1E3I8HBEQUWMX",
+      "kind": "tv",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "Gilmore Girls",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "Gilmore Girls: Season 1",
+      "seasons": [
+        {
+          "season": 1,
+          "official_compact_id": "0SPUFLT5MVNFY1E3I8HBEQUWMX",
+          "official_catalog_id": "amzn1.dv.gti.e5148dc8-b5df-4b06-ab37-2be6675d42b9",
+          "official_link": "/-/zh/detail/0SPUFLT5MVNFY1E3I8HBEQUWMX",
+          "official_id": "0SPUFLT5MVNFY1E3I8HBEQUWMX",
+          "official_title_zh": "Gilmore Girls: Season 1",
+          "year": 2000,
+          "release_date": "2000年10月4日",
+          "official_checked_at": "2026-12-06T12:00:12+00:00",
+          "sources": [
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0SPUFLT5MVNFY1E3I8HBEQUWMX",
+              "retrieved_at": "2026-12-06T12:00:12+00:00"
+            }
+          ],
+          "synopsis_zh": "32 岁的罗蕾莱·吉尔莫和她十几岁的女儿罗莉居住在美国康涅狄格州的星城。罗莉一直梦想考上哈佛大学，但随着她的注意力从求学梦想转移到男生和自立上，罗蕾莱愈发觉得，罗莉身上出现了自己叛逆青春的影子。",
+          "synopsis_status": "ok",
+          "synopsis_source_type": "prime_official",
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0SPUFLT5MVNFY1E3I8HBEQUWMX",
+          "poster": {
+            "path": "images/4c3de590b96724cf65cf936e9c5a99e02da47f51dfac14ce077ee7cdd24052d4.jpg",
+            "sha256": "4c3de590b96724cf65cf936e9c5a99e02da47f51dfac14ce077ee7cdd24052d4",
+            "width": 1280,
+            "height": 720,
+            "scope": "season",
+            "season_number": 1,
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/768f289d915d94a6e83eebbbcf5a96f363c8afe659e31e24f02ce79c7d6cd4ed._SX1280_FMjpg_.jpg",
+            "source_type": "prime_official",
+            "provenance": "public_source_download",
+            "retrieved_at": "2026-12-06T12:00:12+00:00"
+          },
+          "poster_scope": "season",
+          "poster_status": "ok",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s1"
+        },
+        {
+          "season": 2,
+          "official_compact_id": "0L7X1JPSOLORRDRWG8H24CMTN6",
+          "official_catalog_id": "amzn1.dv.gti.666e2768-5e5e-4fd5-9616-bcab7ff6bb92",
+          "official_link": "/-/zh/detail/0L7X1JPSOLORRDRWG8H24CMTN6",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s2",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 3,
+          "official_compact_id": "0FTJVX5NH07IKX9EMEXLHHBREN",
+          "official_catalog_id": "amzn1.dv.gti.0b3be827-fdc7-4323-b477-0a6dbd19847f",
+          "official_link": "/-/zh/detail/0FTJVX5NH07IKX9EMEXLHHBREN",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s3",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 4,
+          "official_compact_id": "0R27JPSA9SUCSYR8N55IH389SK",
+          "official_catalog_id": "amzn1.dv.gti.c91965ac-e2bf-4062-a986-229d851f0a94",
+          "official_link": "/-/zh/detail/0R27JPSA9SUCSYR8N55IH389SK",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s4",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 5,
+          "official_compact_id": "0J02LDP45C7WY0C5BVHIWH35BG",
+          "official_catalog_id": "amzn1.dv.gti.40f7753d-d0aa-4a25-9215-81e13af6ceac",
+          "official_link": "/-/zh/detail/0J02LDP45C7WY0C5BVHIWH35BG",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s5",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 6,
+          "official_compact_id": "0JCUIRN4NQH3OHQ111377GUSAR",
+          "official_catalog_id": "amzn1.dv.gti.46f60573-0247-453f-a4e8-bf379cb3a6c3",
+          "official_link": "/-/zh/detail/0JCUIRN4NQH3OHQ111377GUSAR",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s6",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 7,
+          "official_compact_id": "0TLF5C2HCUGGOEHADBMPCRI0AG",
+          "official_catalog_id": "amzn1.dv.gti.f3e53d9b-68ac-4c9d-9ea4-afd756418cf8",
+          "official_link": "/-/zh/detail/0TLF5C2HCUGGOEHADBMPCRI0AG",
+          "id": "prime:0SPUFLT5MVNFY1E3I8HBEQUWMX:s7",
+          "synopsis_status": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0SPUFLT5MVNFY1E3I8HBEQUWMX",
+          "retrieved_at": "2026-12-06T12:00:12+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {},
+      "prime_series_id": "amzn1.dv.gti.e5148dc8-b5df-4b06-ab37-2be6675d42b9",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront"
+    },
+    {
+      "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+      "slug": "prime-0gicuq8oaujggfosopqrvq9ncx",
+      "prime_id": "0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+      "kind": "tv",
+      "identity_status": "verified_official_mapping",
+      "display_name_zh": "豪斯医生",
+      "name_status": "verified_prime_official",
+      "prime_official_name_zh": "House M.D. - 季 1",
+      "seasons": [
+        {
+          "season": 1,
+          "official_compact_id": "0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+          "official_catalog_id": "amzn1.dv.gti.16df5224-ffab-4752-83df-dd5a078d4481",
+          "official_link": "/-/zh/detail/0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+          "official_id": "0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+          "official_title_zh": "House M.D. - 季 1",
+          "year": 2004,
+          "release_date": "2004年11月15日",
+          "official_checked_at": "2026-12-06T12:00:13+00:00",
+          "sources": [
+            {
+              "type": "prime_official",
+              "name": "Prime Video public page",
+              "url": "https://www.primevideo.com/-/zh/detail/0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+              "retrieved_at": "2026-12-06T12:00:13+00:00"
+            }
+          ],
+          "synopsis_zh": "准备沉沦于耐人寻味的神秘剧集里吧！剧里反派是医学上的恶疾，而英雄是个不羁、备受争议、不信任任何人，尤其是自己病人的医生。 在引人入胜的首放情节里，不爱和病人说话但能力高超的格里高利豪斯医生与他的医疗精英团队正竭力挽救一名说话含糊后昏倒在教室里的幼儿园老师（罗宾汤尼客串）。",
+          "synopsis_status": "ok",
+          "synopsis_source_type": "prime_official",
+          "synopsis_source_url": "https://www.primevideo.com/-/zh/detail/0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+          "poster": {
+            "path": "images/6bddccafa34017cb2db8e985a8d6f6d777613ffb2e6a41ec8ebe84bf3bf346f1.jpg",
+            "sha256": "6bddccafa34017cb2db8e985a8d6f6d777613ffb2e6a41ec8ebe84bf3bf346f1",
+            "width": 1280,
+            "height": 720,
+            "scope": "season",
+            "season_number": 1,
+            "source_url": "https://m.media-amazon.com/images/S/pv-target-images/9e3a1e124c8beb8f4fcaf3ecbc0ada2c3906d7b0d6370506e32c194a2301346d._SX1280_FMjpg_.jpg",
+            "source_type": "prime_official",
+            "provenance": "public_source_download",
+            "retrieved_at": "2026-12-06T12:00:13+00:00"
+          },
+          "poster_scope": "season",
+          "poster_status": "ok",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s1"
+        },
+        {
+          "season": 2,
+          "official_compact_id": "0H2CP3SA6N1QE28S0YCRC5AWJL",
+          "official_catalog_id": "amzn1.dv.gti.20411a95-e3f8-44f5-9461-9a9f6dbb4841",
+          "official_link": "/-/zh/detail/0H2CP3SA6N1QE28S0YCRC5AWJL",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s2",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 3,
+          "official_compact_id": "0H1RJ3STDKHD1N06P8CYHJRIQZ",
+          "official_catalog_id": "amzn1.dv.gti.1ffa7b08-2918-4857-b55d-dff028f68eab",
+          "official_link": "/-/zh/detail/0H1RJ3STDKHD1N06P8CYHJRIQZ",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s3",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 4,
+          "official_compact_id": "0G493MFOB5N15J79Q7LQ9HAU3D",
+          "official_catalog_id": "amzn1.dv.gti.10412fa7-338f-4152-91f3-1c39c48d0bd9",
+          "official_link": "/-/zh/detail/0G493MFOB5N15J79Q7LQ9HAU3D",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s4",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 5,
+          "official_compact_id": "0RC43J3TPD1D632Y3TTEN6PUPU",
+          "official_catalog_id": "amzn1.dv.gti.cdbf0a20-ddc9-467b-9a83-9d21e89a09c2",
+          "official_link": "/-/zh/detail/0RC43J3TPD1D632Y3TTEN6PUPU",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s5",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 6,
+          "official_compact_id": "0O25KO2G8YTQ9TVXVYZKE2IOYY",
+          "official_catalog_id": "amzn1.dv.gti.96665ea6-a50d-4a50-97ca-21c8a1d388ea",
+          "official_link": "/-/zh/detail/0O25KO2G8YTQ9TVXVYZKE2IOYY",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s6",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 7,
+          "official_compact_id": "0JKJCT6MOLA3E2DUIXOZ8Y3IV6",
+          "official_catalog_id": "amzn1.dv.gti.4a91b060-89fc-4e11-939b-bfd7c93d3442",
+          "official_link": "/-/zh/detail/0JKJCT6MOLA3E2DUIXOZ8Y3IV6",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s7",
+          "synopsis_status": "missing"
+        },
+        {
+          "season": 8,
+          "official_compact_id": "0PR16TOPUMCMHLJD69B6GY8C56",
+          "official_catalog_id": "amzn1.dv.gti.b2f6c4af-7693-4689-8557-591ac0cfb17a",
+          "official_link": "/-/zh/detail/0PR16TOPUMCMHLJD69B6GY8C56",
+          "id": "prime:0GICUQ8OAUJGGFOSOPQRVQ9NCX:s8",
+          "synopsis_status": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "type": "prime_official",
+          "name": "Prime Video public page",
+          "url": "https://www.primevideo.com/-/zh/detail/0GICUQ8OAUJGGFOSOPQRVQ9NCX",
+          "retrieved_at": "2026-12-06T12:00:13+00:00"
+        }
+      ],
+      "original_title": null,
+      "aliases_zh": [],
+      "details": {},
+      "prime_series_id": "amzn1.dv.gti.16df5224-ffab-4752-83df-dd5a078d4481",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront"
     }
   ]
