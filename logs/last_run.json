@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-08T14:31:18+00:00",
-  "finished_at": "2026-12-08T14:32:34+00:00",
+  "started_at": "2026-12-09T16:50:26+00:00",
+  "finished_at": "2026-12-09T16:52:20+00:00",
   "status": "partial",
-  "processed": 293,
-  "checked": 10,
-  "retained_without_refresh": 283,
-  "reused": 269,
+  "processed": 299,
+  "checked": 29,
+  "retained_without_refresh": 270,
+  "reused": 255,
   "pending": 35,
   "deferred": 0,
-  "attempted": 24,
+  "attempted": 44,
   "budget_seconds": 1200,
   "new_verified_titles": 6,
   "failures": 37,
@@ -1332,17 +1332,20 @@
     },
     {
       "id": "prime:0NBVXAJ6EQW7OTHPOIWASZ9313",
-      "checked": [],
+      "checked": [
+        "prime_official:0NBVXAJ6EQW7OTHPOIWASZ9313"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0FD2RKCTYSPIRT0XJ2HO0X6TR6",
-      "checked": [],
+      "checked": [
+        "prime_official:0FD2RKCTYSPIRT0XJ2HO0X6TR6",
+        "prime_official:0NGB908JKDOZ29WLQ2GS45USOV"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0QQB41W1D6OXPODUOSE4IYST7E",
@@ -1388,10 +1391,11 @@
     },
     {
       "id": "prime:0GZ76HXP3TQS4E42G5JI9KQR6Q",
-      "checked": [],
+      "checked": [
+        "prime_official:0GZ76HXP3TQS4E42G5JI9KQR6Q"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0S0OIMOTSETYIWA2EVTWWH7JR9",
@@ -1402,17 +1406,19 @@
     },
     {
       "id": "prime:0HBE4W5I7RRPPPB63C8GBBZ5I8",
-      "checked": [],
+      "checked": [
+        "prime_official:0HBE4W5I7RRPPPB63C8GBBZ5I8"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0HQZH1S9GAK1T4I30G7BCCXCSZ",
-      "checked": [],
+      "checked": [
+        "prime_official:0HQZH1S9GAK1T4I30G7BCCXCSZ"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0H5X9VAJP3WU9CMN0CPCM63K2S",
@@ -1582,66 +1588,75 @@
     },
     {
       "id": "prime:0KIGMC6N9VCRTOSEGV2PS25N0K",
-      "checked": [],
+      "checked": [
+        "prime_official:0KIGMC6N9VCRTOSEGV2PS25N0K"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0ISRGOILN75SRC7LPEWGTEFAWU",
-      "checked": [],
+      "checked": [
+        "prime_official:0ISRGOILN75SRC7LPEWGTEFAWU"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0KREI4H24CHW3BDJFJW335IIRA",
-      "checked": [],
+      "checked": [
+        "prime_official:0KREI4H24CHW3BDJFJW335IIRA"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0TOIBNTDLDYAT07BYHEJAW9GH9",
-      "checked": [],
+      "checked": [
+        "prime_official:0TOIBNTDLDYAT07BYHEJAW9GH9"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0QV595XEAHBIE2CH0RAA89ES5V",
-      "checked": [],
+      "checked": [
+        "prime_official:0QV595XEAHBIE2CH0RAA89ES5V"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0TIU4JU2OACKZRS6DJYGBPWU7G",
-      "checked": [],
+      "checked": [
+        "prime_official:0TIU4JU2OACKZRS6DJYGBPWU7G"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0KWNTFYOW4E9G1OBXT9BUN2Z6X",
-      "checked": [],
+      "checked": [
+        "prime_official:0KWNTFYOW4E9G1OBXT9BUN2Z6X"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0SZAYS49ORSPXDTX6OSYEP7FV6",
-      "checked": [],
+      "checked": [
+        "prime_official:0SZAYS49ORSPXDTX6OSYEP7FV6"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0M3G53UPJMR9M2WMN4UO0O41UR",
-      "checked": [],
+      "checked": [
+        "prime_official:0M3G53UPJMR9M2WMN4UO0O41UR"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0JK1HA6MPXLYO5BJYXC61PGLSD",
@@ -1743,10 +1758,11 @@
     },
     {
       "id": "prime:0HRQ67NQZWBZNAJCML7WX8VXYY",
-      "checked": [],
+      "checked": [
+        "prime_official:0HRQ67NQZWBZNAJCML7WX8VXYY"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0NBEP43Q4HTY2XGVJDEEI6BG0X",
@@ -1778,18 +1794,18 @@
     },
     {
       "id": "prime:0FF2SKGT92MS7VE0SZWCAIKZ7R",
-      "checked": [
-        "prime_official:0FF2SKGT92MS7VE0SZWCAIKZ7R"
-      ],
-      "failures": [],
-      "status": "checked"
-    },
-    {
-      "id": "prime:0F70VSR2U5TZ8DPRTBAZMYKO60",
       "checked": [],
       "failures": [],
       "status": "reused",
       "previous_status": "checked"
+    },
+    {
+      "id": "prime:0F70VSR2U5TZ8DPRTBAZMYKO60",
+      "checked": [
+        "prime_official:0F70VSR2U5TZ8DPRTBAZMYKO60"
+      ],
+      "failures": [],
+      "status": "checked"
     },
     {
       "id": "prime:0TWROLY7CIQMYP2WBPM7XKZI6E",
@@ -1983,11 +1999,10 @@
     },
     {
       "id": "prime:0U595BSAIY6JP5I1WBTDZAVWG9",
-      "checked": [
-        "prime_official:0U595BSAIY6JP5I1WBTDZAVWG9"
-      ],
+      "checked": [],
       "failures": [],
-      "status": "checked"
+      "status": "reused",
+      "previous_status": "checked"
     },
     {
       "id": "prime:0I6CIETYDGXNY12IEUOOO3V04Z",
@@ -1998,33 +2013,33 @@
     },
     {
       "id": "prime:0LTQ8DGDU40Z1T8G3MNLMC7XEB",
-      "checked": [
-        "prime_official:0LTQ8DGDU40Z1T8G3MNLMC7XEB"
-      ],
+      "checked": [],
       "failures": [],
-      "status": "checked"
+      "status": "reused",
+      "previous_status": "checked"
     },
     {
       "id": "prime:0RYOLIDDR9BUNAK8SXOUABD2KC",
-      "checked": [],
-      "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
-    },
-    {
-      "id": "prime:0GDDZX9KUOIZ7RLO3ZD0QE0HRX",
       "checked": [
-        "prime_official:0GDDZX9KUOIZ7RLO3ZD0QE0HRX"
+        "prime_official:0RYOLIDDR9BUNAK8SXOUABD2KC"
       ],
       "failures": [],
       "status": "checked"
     },
     {
-      "id": "prime:0RNA7FGRLKHSV1BNM01TY8Q33T",
+      "id": "prime:0GDDZX9KUOIZ7RLO3ZD0QE0HRX",
       "checked": [],
       "failures": [],
       "status": "reused",
       "previous_status": "checked"
+    },
+    {
+      "id": "prime:0RNA7FGRLKHSV1BNM01TY8Q33T",
+      "checked": [
+        "prime_official:0RNA7FGRLKHSV1BNM01TY8Q33T"
+      ],
+      "failures": [],
+      "status": "checked"
     },
     {
       "id": "prime:0RUIXUPXN7Y81XZNI33TAQ8ZF9",
@@ -2035,24 +2050,27 @@
     },
     {
       "id": "prime:0H7HKSZTGMWJ6UNYBSKC7Z4QW3",
-      "checked": [],
+      "checked": [
+        "prime_official:0H7HKSZTGMWJ6UNYBSKC7Z4QW3"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0MIM5BCJEH2XM0W11YPY5RKMGS",
-      "checked": [],
+      "checked": [
+        "prime_official:0MIM5BCJEH2XM0W11YPY5RKMGS"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0NF63ZTHF0RB5LRSQNO3WYK1FR",
-      "checked": [],
+      "checked": [
+        "prime_official:0NF63ZTHF0RB5LRSQNO3WYK1FR"
+      ],
       "failures": [],
-      "status": "reused",
-      "previous_status": "checked"
+      "status": "checked"
     },
     {
       "id": "prime:0MIN86QA8YWO47JNMTNH1NYTKE",
@@ -2182,15 +2200,10 @@
     },
     {
       "id": "prime:0T5V7A8BMUUO5ZZG1DT4BL70BR",
-      "checked": [
-        "prime_official:0T5V7A8BMUUO5ZZG1DT4BL70BR",
-        "prime_official:0KAFPP1MAADAFUOA6I2WR5D4TM",
-        "prime_official:0NLN7HPTV0V9125UVB41HCIUNF",
-        "prime_official:0IKIUUPNDAEFPGV40BBYEBBVEH",
-        "prime_official:0S889MF6A5RLBABFIURRMZ51MJ"
-      ],
+      "checked": [],
       "failures": [],
-      "status": "checked"
+      "status": "reused",
+      "previous_status": "checked"
     },
     {
       "id": "prime:0Q7FZBESMIT6LKJU9PTPBJ6TGG",
@@ -2217,39 +2230,76 @@
       "id": "prime:0J5TX3YEAD109XOB7K383OP0QR",
       "checked": [
         "prime_official:0J5TX3YEAD109XOB7K383OP0QR",
+        "prime_official:0IBLB8Q5LGWAR8TMBD9MSC565C",
         "prime_official:0NECLB3E6IMP15GBQPKRRNZMY2",
         "prime_official:0MFRP5JDDJ1XP1HPPWWBXNMHMD",
         "prime_official:0Q0VLEU38EHJ9JXEG65BWX7HS3"
-      ],
-      "failures": [
-        {
-          "source": "prime_official",
-          "official_id": "0IBLB8Q5LGWAR8TMBD9MSC565C",
-          "reason": "www.primevideo.com: redirect unavailable or refused"
-        }
-      ],
-      "status": "partial"
-    },
-    {
-      "id": "prime:0LTQ8CGB9SVQXN6ZOZV4B991PB",
-      "checked": [
-        "prime_official:0LTQ8CGB9SVQXN6ZOZV4B991PB",
-        "prime_official:0OFI6V6EQ1V9MIF1D8BN3F4CBB",
-        "prime_official:0HG0HDYIGKB8G2HHPR22GNNSK2",
-        "prime_official:0LL7BR2ZZGS17Y072A5X7R6FV2",
-        "prime_official:0MJAY4HHCEUW6E4MAJGJ5FD9OD",
-        "prime_official:0OJRN5JJU911NDGQZ9WJPMXIU6",
-        "prime_official:0L8EYV0X1RU0XF96GWCZI3K13X",
-        "prime_official:0PM4PTICGRK4DSUNR80SWIJJQF"
       ],
       "failures": [],
       "status": "checked"
     },
     {
+      "id": "prime:0LTQ8CGB9SVQXN6ZOZV4B991PB",
+      "checked": [],
+      "failures": [],
+      "status": "reused",
+      "previous_status": "checked"
+    },
+    {
       "id": "prime:0GZCWV7IOJ8M9624JD5A4HA66B",
+      "checked": [],
+      "failures": [],
+      "status": "reused",
+      "previous_status": "checked"
+    },
+    {
+      "id": "prime:0LYLRKIMS9193ONHXW960FVO6M",
       "checked": [
-        "prime_official:0GZCWV7IOJ8M9624JD5A4HA66B",
-        "prime_official:0GMSR5WMNJ6EMYQRQ6Y2587WAF"
+        "prime_official:0LYLRKIMS9193ONHXW960FVO6M"
+      ],
+      "failures": [],
+      "status": "checked"
+    },
+    {
+      "id": "prime:0HKE92W1PWXQ02L3KS5VETBBXG",
+      "checked": [],
+      "failures": [
+        {
+          "source": "prime_official",
+          "official_id": "0HKE92W1PWXQ02L3KS5VETBBXG",
+          "reason": "www.primevideo.com: redirect unavailable or refused"
+        }
+      ],
+      "status": "failed"
+    },
+    {
+      "id": "prime:0RCUS5J37XM4TBACJ86NPO5A39",
+      "checked": [
+        "prime_official:0RCUS5J37XM4TBACJ86NPO5A39"
+      ],
+      "failures": [],
+      "status": "checked"
+    },
+    {
+      "id": "prime:0H3713XUHHJNKVF9YDV72XU1VG",
+      "checked": [
+        "prime_official:0H3713XUHHJNKVF9YDV72XU1VG"
+      ],
+      "failures": [],
+      "status": "checked"
+    },
+    {
+      "id": "prime:0M6KRHU07CPOR0U0X2G46R2EMF",
+      "checked": [
+        "prime_official:0M6KRHU07CPOR0U0X2G46R2EMF"
+      ],
+      "failures": [],
+      "status": "checked"
+    },
+    {
+      "id": "prime:0G09O3U0SEXYXD3GGQIDZEH32I",
+      "checked": [
+        "prime_official:0G09O3U0SEXYXD3GGQIDZEH32I"
       ],
       "failures": [],
       "status": "checked"
@@ -2258,18 +2308,18 @@
   "discovery_failures": [
     {
       "source": "discovery_detail",
-      "official_id": "B0HQ1F8KJD",
+      "official_id": "B09M7SHB6B",
       "reason": "Prime page identity mismatch"
     },
     {
       "source": "discovery_detail",
-      "official_id": "B0H57KXMD8",
+      "official_id": "B09PQDYN2R",
       "reason": "Prime page identity mismatch"
     },
     {
       "source": "discovery_detail",
-      "official_id": "B0HTGWLL8X",
-      "reason": "Prime page is not a film/TV title"
+      "official_id": "B0HHZRQGK1",
+      "reason": "Prime page identity mismatch"
     },
     {
       "source": "discovery_detail",
@@ -2278,119 +2328,119 @@
     },
     {
       "source": "discovery_detail",
-      "official_id": "B0HHZRQGK1",
+      "official_id": "B0H57KXMD8",
       "reason": "Prime page identity mismatch"
     }
   ],
   "discovery_queue": [
     {
-      "prime_id": "B0HQ1F8KJD",
+      "prime_id": "B09M7SHB6B",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "pending_review",
       "reason": "Prime page identity mismatch"
     },
     {
-      "prime_id": "B0H57KXMD8",
+      "prime_id": "B09PQDYN2R",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
-      "status": "pending_review",
-      "reason": "Prime page identity mismatch"
-    },
-    {
-      "prime_id": "B0HTGWLL8X",
-      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
-      "status": "pending_review",
-      "reason": "Prime page is not a film/TV title"
-    },
-    {
-      "prime_id": "0S0WXS1U1QJ8MTVB4G4NWZTHTQ",
-      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "pending_review",
       "reason": "Prime page identity mismatch"
     },
     {
       "prime_id": "B0HHZRQGK1",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "pending_review",
       "reason": "Prime page identity mismatch"
     },
     {
-      "prime_id": "0LYLRKIMS9193ONHXW960FVO6M",
+      "prime_id": "0S0WXS1U1QJ8MTVB4G4NWZTHTQ",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
+      "status": "pending_review",
+      "reason": "Prime page identity mismatch"
+    },
+    {
+      "prime_id": "B0H57KXMD8",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
+      "status": "pending_review",
+      "reason": "Prime page identity mismatch"
+    },
+    {
+      "prime_id": "0SKP193FZJGMMWM136MM9KF1HS",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "verified_public_prime_page"
     },
     {
-      "prime_id": "0ILGJ4D4ZYPGJCCG2VNGX3LCR3",
+      "prime_id": "0SC69IKD26KP82MBXI2T75LDMR",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
+      "status": "verified_public_prime_page"
+    },
+    {
+      "prime_id": "0J0SQMKFG51K9S3UTU9SDEMT7D",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "pending_review",
       "reason": "possible existing series/new season; identity needs confirmation"
     },
     {
-      "prime_id": "0HKE92W1PWXQ02L3KS5VETBBXG",
+      "prime_id": "0LFWIU2C41WFB9L421X5GKDAKC",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "verified_public_prime_page"
     },
     {
-      "prime_id": "0TDY5ZV7OX9E4MJYBTL5ODPZVI",
+      "prime_id": "0H2PID0WYOB9GV1RV213BWBLJX",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
+      "status": "verified_public_prime_page"
+    },
+    {
+      "prime_id": "0I9HX3O5BH170HU9EZEBYSZACG",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
+      "status": "verified_public_prime_page"
+    },
+    {
+      "prime_id": "0SKQF6PUM2Q0YH149GPRT21687",
+      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "pending_review",
       "reason": "possible existing series/new season; identity needs confirmation"
     },
     {
-      "prime_id": "0RCUS5J37XM4TBACJ86NPO5A39",
+      "prime_id": "0KRTKA4NT1EVK8JP2TOTVBR0LZ",
       "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
-      "status": "verified_public_prime_page"
-    },
-    {
-      "prime_id": "0H3713XUHHJNKVF9YDV72XU1VG",
-      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
-      "status": "verified_public_prime_page"
-    },
-    {
-      "prime_id": "0M6KRHU07CPOR0U0X2G46R2EMF",
-      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
-      "status": "verified_public_prime_page"
-    },
-    {
-      "prime_id": "0G09O3U0SEXYXD3GGQIDZEH32I",
-      "discovery_source": "https://www.primevideo.com/-/zh/storefront",
-      "discovered_at": "2026-12-08T14:32:24+00:00",
+      "discovered_at": "2026-12-09T16:52:08+00:00",
       "status": "verified_public_prime_page"
     }
   ],
   "version": {
-    "version": "b482972a729c6420",
-    "catalog_sha256": "b482972a729c6420b678bd375187029823ba17d23dd2fbec66fceac352cd2037",
-    "catalog_path": "releases/b482972a729c6420b678bd375187029823ba17d23dd2fbec66fceac352cd2037/catalog.json",
-    "generated_at": "2026-12-08T14:32:34+00:00",
+    "version": "d95a9883b6b30a82",
+    "catalog_sha256": "d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6",
+    "catalog_path": "releases/d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6/catalog.json",
+    "generated_at": "2026-12-09T16:52:20+00:00",
     "last_success_at": "2026-10-29T00:56:48+00:00",
     "publication_reason": "partial_sync",
-    "item_count": 299,
-    "image_count": 436,
+    "item_count": 305,
+    "image_count": 443,
     "refresh_status": "partial",
-    "last_attempt_at": "2026-12-08T14:32:34+00:00",
-    "last_partial_at": "2026-12-08T14:32:34+00:00",
+    "last_attempt_at": "2026-12-09T16:52:20+00:00",
+    "last_partial_at": "2026-12-09T16:52:20+00:00",
     "refresh_counts": {
-      "processed": 293,
-      "checked": 10,
-      "reused": 269,
+      "processed": 299,
+      "checked": 29,
+      "reused": 255,
       "pending": 35,
       "failures": 37,
-      "attempted": 24,
+      "attempted": 44,
       "deferred": 0,
       "budget_seconds": 1200
     },
-    "previous_catalog_path": "releases/119f5da359ce2508645e43e7e02c14f87f72d9a40c3eedd2c1d436c10fe630f2/catalog.json"
+    "previous_catalog_path": "releases/b482972a729c6420b678bd375187029823ba17d23dd2fbec66fceac352cd2037/catalog.json"
   }
 }
