@@ -1,42 +1,100 @@
 {
-  "checked_at": "2026-12-01T21:58:21+00:00",
+  "checked_at": "2026-12-09T17:24:15+00:00",
   "searched": 36,
-  "direct_verified": 1,
+  "direct_verified": 2,
   "cache_hits": 0,
-  "skipped_verified": 61,
-  "pending": 152,
+  "skipped_verified": 68,
+  "pending": 181,
   "attempted": 12,
-  "monthly_reserved": 36,
+  "monthly_reserved": 72,
   "monthly_limit": 100,
   "summaries": {
     "attempted": 0,
     "verified": 0,
-    "pending": 179,
+    "pending": 226,
     "cache_hits": 0
   },
   "keys_configured": 4,
   "key_failovers": 0,
-  "remaining_unverified": 207,
-  "direct_network_errors": 2,
+  "remaining_unverified": 235,
+  "direct_network_errors": 1,
   "source_diagnostics": [
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
     {
       "host": "baike.baidu.com",
       "http_status": 403
     },
     {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
       "host": "zh.wikipedia.org",
       "http_status": 429
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
+    },
+    {
+      "host": "movie.douban.com",
+      "http_status": 301
     }
   ],
   "verified_changes": [
     {
-      "id": "prime:B0B6QGZXXP",
-      "before": "狮鹫",
-      "after": "狮鹫",
+      "id": "prime:B0DJPRGTF2",
+      "before": "秘密关卡",
+      "after": "秘密关卡",
+      "name_status": "verified_title_sources"
+    },
+    {
+      "id": "prime:B0GGLLCQM5",
+      "before": "56天",
+      "after": "56天",
       "name_status": "verified_title_sources"
     }
   ],
-  "published_name_changes": 1,
+  "published_name_changes": 2,
   "lookup_order": [
     "tavily",
     "douban",
@@ -45,27 +103,27 @@
   ],
   "status": "completed_with_pending",
   "version": {
-    "version": "369510a22286858d",
-    "catalog_sha256": "369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c",
-    "catalog_path": "releases/369510a22286858d71d6b36663db4663c3a96179aad372e0bbfdf49876dda22c/catalog.json",
-    "generated_at": "2026-12-01T22:00:47+00:00",
+    "version": "9125ad1d9fe9e812",
+    "catalog_sha256": "9125ad1d9fe9e812421d0e02aa807483ea61eba28b244a479e3afb3e1aaec0a6",
+    "catalog_path": "releases/9125ad1d9fe9e812421d0e02aa807483ea61eba28b244a479e3afb3e1aaec0a6/catalog.json",
+    "generated_at": "2026-12-09T17:26:39+00:00",
     "last_success_at": "2026-10-29T00:56:48+00:00",
     "publication_reason": "verified_title_lookup",
-    "item_count": 269,
-    "image_count": 378,
+    "item_count": 305,
+    "image_count": 443,
     "refresh_status": "partial",
-    "last_attempt_at": "2026-12-01T21:12:34+00:00",
-    "last_partial_at": "2026-12-01T21:12:34+00:00",
+    "last_attempt_at": "2026-12-09T16:52:20+00:00",
+    "last_partial_at": "2026-12-09T16:52:20+00:00",
     "refresh_counts": {
-      "processed": 268,
-      "checked": 22,
-      "reused": 234,
+      "processed": 299,
+      "checked": 29,
+      "reused": 255,
       "pending": 35,
-      "failures": 29,
-      "attempted": 34,
+      "failures": 37,
+      "attempted": 44,
       "deferred": 0,
       "budget_seconds": 1200
     },
-    "previous_catalog_path": "releases/495d10b6158ecdf16e7ba8be08932975ecf00cf0dda59f54d3efe840323879a8/catalog.json"
+    "previous_catalog_path": "releases/d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6/catalog.json"
   }
 }

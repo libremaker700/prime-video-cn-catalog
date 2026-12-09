@@ -1,6 +1,6 @@
 {
   "schema": "prime-video-cn-catalog/1",
-  "generated_at": "2026-12-09T16:52:20+00:00",
+  "generated_at": "2026-12-09T17:26:39+00:00",
   "item_count": 305,
   "items": [
     {
@@ -7211,9 +7211,11 @@
       "original_title": "Secret Level",
       "english_title": "Secret Level",
       "display_name_zh": "秘密关卡",
-      "name_status": "existing_app_curated_not_fresh_web_verified",
+      "name_status": "verified_title_sources",
       "prime_official_name_zh": "秘密关卡 第一季",
-      "aliases_zh": [],
+      "aliases_zh": [
+        "秘密关卡"
+      ],
       "synopsis_zh": "",
       "synopsis_source_type": null,
       "details": {
@@ -7277,13 +7279,19 @@
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0IT5QD04WG06AKTABIYKVOTHYM",
           "retrieved_at": "2026-12-05T12:03:21+00:00"
+        },
+        {
+          "type": "tavily_retrieved_encyclopedia_page",
+          "url": "https://baike.baidu.com/item/Secret%20Level/64812240",
+          "retrieved_at": "2026-12-09T17:24:15+00:00"
         }
       ],
       "updated_at": "2026-12-05T12:03:22+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "metadata_attempted_at": "2026-12-05T12:03:22+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-12-05T12:03:22+00:00"
+      "metadata_checked_at": "2026-12-05T12:03:22+00:00",
+      "name_checked_at": "2026-12-09T17:24:15+00:00"
     },
     {
       "id": "prime:B086VWBXP5",
@@ -11534,9 +11542,11 @@
       "original_title": "56 Days",
       "english_title": "56 Days",
       "display_name_zh": "56天",
-      "name_status": "existing_app_curated_not_fresh_web_verified",
+      "name_status": "verified_title_sources",
       "prime_official_name_zh": "56天 - 第一季",
-      "aliases_zh": [],
+      "aliases_zh": [
+        "56天"
+      ],
       "synopsis_zh": "",
       "synopsis_source_type": null,
       "details": {
@@ -11600,13 +11610,19 @@
           "name": "Prime Video public page",
           "url": "https://www.primevideo.com/-/zh/detail/0HCZJ018R3B4CFCCF2LMJA8W0G",
           "retrieved_at": "2026-12-05T12:10:05+00:00"
+        },
+        {
+          "type": "tavily_retrieved_encyclopedia_page",
+          "url": "https://baike.baidu.com/item/56%E5%A4%A9/67072621",
+          "retrieved_at": "2026-12-09T17:24:15+00:00"
         }
       ],
       "updated_at": "2026-12-05T12:10:08+00:00",
       "snapshot_status": "existing_app_snapshot_not_redownloaded",
       "metadata_attempted_at": "2026-12-05T12:10:08+00:00",
       "refresh_status": "checked",
-      "metadata_checked_at": "2026-12-05T12:10:08+00:00"
+      "metadata_checked_at": "2026-12-05T12:10:08+00:00",
+      "name_checked_at": "2026-12-09T17:24:15+00:00"
     },
     {
       "id": "prime:B0H8V4PTP8",

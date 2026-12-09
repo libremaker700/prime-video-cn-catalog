@@ -1,10 +1,10 @@
 {
-  "version": "d95a9883b6b30a82",
-  "catalog_sha256": "d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6",
-  "catalog_path": "releases/d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6/catalog.json",
-  "generated_at": "2026-12-09T16:52:20+00:00",
+  "version": "9125ad1d9fe9e812",
+  "catalog_sha256": "9125ad1d9fe9e812421d0e02aa807483ea61eba28b244a479e3afb3e1aaec0a6",
+  "catalog_path": "releases/9125ad1d9fe9e812421d0e02aa807483ea61eba28b244a479e3afb3e1aaec0a6/catalog.json",
+  "generated_at": "2026-12-09T17:26:39+00:00",
   "last_success_at": "2026-10-29T00:56:48+00:00",
-  "publication_reason": "partial_sync",
+  "publication_reason": "verified_title_lookup",
   "item_count": 305,
   "image_count": 443,
   "refresh_status": "partial",
@@ -20,5 +20,5 @@
     "deferred": 0,
     "budget_seconds": 1200
   },
-  "previous_catalog_path": "releases/b482972a729c6420b678bd375187029823ba17d23dd2fbec66fceac352cd2037/catalog.json"
+  "previous_catalog_path": "releases/d95a9883b6b30a824acee9641a9a1369635e46d7a349ae9c5899062ee9d5ddf6/catalog.json"
 }
